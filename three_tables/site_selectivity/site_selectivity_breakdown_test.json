@@ -1,0 +1,11 @@
+{
+  "total_input": 123,
+  "valid_samples": 43,
+  "filtered_out": 80,
+  "fail_smiles_parse": 0,
+  "fail_mcs": 22,
+  "fail_no_change": 28,
+  "fail_candidate_lt2": 30,
+  "fail_true_not_in_candidate": 0,
+  "success": 43
+}
