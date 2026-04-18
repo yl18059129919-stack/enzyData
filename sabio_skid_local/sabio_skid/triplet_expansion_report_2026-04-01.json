@@ -1,0 +1,19 @@
+{
+  "new_triplets_added": 81,
+  "from_strict_closed_loop": 11,
+  "from_enzyme_product_expansion": 70,
+  "filters": {
+    "invalid_smiles": 20921,
+    "cofactor_filtered": 42060,
+    "deduplicated": 907,
+    "missing_sequence": 0
+  },
+  "valid_reaction_with_sequence": 257,
+  "reaction_missing_sequence": 62890,
+  "reaction_missing_product": 223,
+  "outputs": {
+    "new_rows_path": "C:\\Users\\YangLu\\Desktop\\data scraping\\selectivity_moe_trainable_catalog_new_triplets_2026-04-01.csv",
+    "merged_path": "C:\\Users\\YangLu\\Desktop\\data scraping\\selectivity_moe_trainable_catalog_expanded_sabio_skid_literature_2026-04-01.strict.csv",
+    "report_path": "C:\\Users\\YangLu\\Desktop\\data scraping\\triplet_expansion_report_2026-04-01.json"
+  }
+}

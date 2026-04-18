@@ -1,0 +1,413 @@
+{
+  "run_args": {
+    "debug_single": "",
+    "batch_size": 50
+  },
+  "source_stats": {
+    "skid_total_rows": 50,
+    "rows_selected_for_processing": 50,
+    "rows_with_pmid": 49,
+    "rows_with_doi": 49,
+    "rows_title_rescued_europepmc": 0,
+    "rows_title_rescued_crossref": 49,
+    "rows_doi_rescued_europepmc": 0,
+    "title_rescued_count": 49,
+    "doi_resolved_count": 49,
+    "rows_with_same_pmid_candidates": 0,
+    "rows_with_same_identity_candidates": 24,
+    "rows_with_any_candidates": 24,
+    "rows_with_table_text": 1,
+    "rows_with_supplementary_text": 41,
+    "publisher_pages_fetched": 24,
+    "supplementary_found": 51,
+    "tables_extracted": 2,
+    "products_extracted": 8,
+    "sabio_unique_pmids_indexed": 7077
+  },
+  "output": {
+    "new_rows": 1,
+    "new_triplets_added": 1,
+    "valid_smiles": 1,
+    "validation_passed": 1,
+    "accepted_same_pmid_unique": 0,
+    "accepted_text_validated": 1,
+    "accepted_other": 0,
+    "mutated_sequences_applied": 0,
+    "deduped_against_baseline": 0,
+    "deduped_internal": 0,
+    "new_rows_csv": "C:\\Users\\YangLu\\Desktop\\data scraping\\skid_literature_completed_new_rows_2026-03-31.csv",
+    "expanded_catalog_csv": "C:\\Users\\YangLu\\Desktop\\data scraping\\selectivity_moe_trainable_catalog_expanded_sabio_skid_literature_2026-03-31.csv"
+  },
+  "funnel_stats": {
+    "skid_total": 50,
+    "entered_pipeline": 50,
+    "products_extracted": 8,
+    "smiles_resolved": 1,
+    "validation_passed": 1,
+    "new_triplets_added": 1
+  },
+  "top_reject_reasons": [
+    {
+      "reason": "no_candidate_products",
+      "count": 26
+    },
+    {
+      "reason": "candidate_not_in_text",
+      "count": 23
+    }
+  ],
+  "top_failed_products": [
+    {
+      "name": "2-Butanone",
+      "reason": "validation_fail",
+      "count": 3
+    },
+    {
+      "name": "Benzaldehyde",
+      "reason": "validation_fail",
+      "count": 3
+    },
+    {
+      "name": "Benzoate",
+      "reason": "validation_fail",
+      "count": 3
+    },
+    {
+      "name": "2-Pentanone",
+      "reason": "validation_fail",
+      "count": 2
+    },
+    {
+      "name": "Hexanal",
+      "reason": "validation_fail",
+      "count": 2
+    },
+    {
+      "name": "Butanal",
+      "reason": "validation_fail",
+      "count": 2
+    },
+    {
+      "name": "Propanal",
+      "reason": "validation_fail",
+      "count": 2
+    },
+    {
+      "name": "1-Pentanal",
+      "reason": "validation_fail",
+      "count": 2
+    },
+    {
+      "name": "Cyclohexanone",
+      "reason": "validation_fail",
+      "count": 2
+    },
+    {
+      "name": "cope with energy deficiency during hypoxic stress",
+      "reason": "pubchem_fail",
+      "count": 1
+    },
+    {
+      "name": "ne reductions",
+      "reason": "pubchem_fail",
+      "count": 1
+    },
+    {
+      "name": "Acetone",
+      "reason": "validation_fail",
+      "count": 1
+    },
+    {
+      "name": "Cyclohexanol",
+      "reason": "validation_fail",
+      "count": 1
+    }
+  ],
+  "missing_reason_counts": [
+    [
+      "no_candidate_products",
+      26
+    ],
+    [
+      "candidate_not_in_text",
+      23
+    ]
+  ],
+  "audit_rows": [
+    {
+      "entry_id": "SKiD_kcat_21",
+      "sheet": "kcat_dataset",
+      "source_row_number": "22",
+      "substrate_name": "Cyclohexanol",
+      "substrate_smiles": "C1(CCCCC1)O",
+      "product_name": "Cyclohexanone",
+      "product_smiles": "C1CCC(=O)CC1",
+      "ec_number": "1.1.1.1",
+      "uniprot": "Q9Y9P9",
+      "match_mode": "same_identity_sabio_text_validated",
+      "pmids": [
+        "16233615"
+      ],
+      "dois": [
+        "10.1263/jbb.97.202"
+      ],
+      "source_paper_url": "https://doi.org/10.1016/s1389-1723(04)70191-7",
+      "reference_resolution_sources": [
+        "title_crossref"
+      ],
+      "table_text_found": false,
+      "supplementary_text_found": true,
+      "supplementary_link_count": 1,
+      "applied_mutations": [],
+      "resolved_sequence_source": "UniProt"
+    }
+  ],
+  "missing_rows": [
+    {
+      "entry_id": "SKiD_kcat_1",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_2",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_3",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_4",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_5",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_6",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_7",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_8",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_9",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_10",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_11",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_12",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_13",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_14",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_15",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_16",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_17",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_18",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_19",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_20",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_22",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_23",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_24",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_25",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_26",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_27",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_28",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_29",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_30",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_31",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_32",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_33",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_34",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_35",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_36",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_37",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_38",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_39",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_40",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_41",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_42",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_43",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_44",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_45",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_46",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_47",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_48",
+      "missing_type": "product_smiles",
+      "reason": "no_candidate_products"
+    },
+    {
+      "entry_id": "SKiD_kcat_49",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    },
+    {
+      "entry_id": "SKiD_kcat_50",
+      "missing_type": "product_smiles",
+      "reason": "candidate_not_in_text"
+    }
+  ],
+  "debug_single": []
+}

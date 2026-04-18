@@ -1,0 +1,19 @@
+{
+  "total_reactions_processed": 11838,
+  "new_triplets_added": 384,
+  "new_pairs_added": 357,
+  "filtered": {
+    "missing_smiles": 17169,
+    "missing_sequence": 6422,
+    "cofactor_removed": 9218,
+    "ambiguous": 165,
+    "deduplicated": 458
+  },
+  "cache_hits": {
+    "pubchem": 0,
+    "uniprot": 1
+  },
+  "reaction_sources": [
+    "E:\\enzyml_data\\kegg\\kegg_dump\\tsv\\reaction.tsv"
+  ]
+}

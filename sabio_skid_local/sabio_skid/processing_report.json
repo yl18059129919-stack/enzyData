@@ -1,0 +1,41 @@
+{
+  "input_paths": {
+    "candidate_pool": "C:\\Users\\YangLu\\Desktop\\data scraping\\reaction_candidate_pool.csv",
+    "catalog": "C:\\Users\\YangLu\\Desktop\\selectivity_moe_trainable\\v1\\selectivity_moe_trainable_catalog.csv",
+    "sabio_skid_new_rows": "C:\\Users\\YangLu\\Desktop\\data scraping\\sabio_skid_catalog_aligned_new_rows_2026-03-31.csv",
+    "skid_literature_new_rows": "C:\\Users\\YangLu\\Desktop\\data scraping\\skid_literature_completed_new_rows_2026-03-31.csv",
+    "expansion_report_json": "C:\\Users\\YangLu\\Desktop\\data scraping\\sabio_skid_expansion_report_2026-03-31.json"
+  },
+  "field_mapping": {
+    "substrate_smiles": "substrate_smiles",
+    "product_smiles": "product_smiles",
+    "enzyme_sequence": "resolved_sequence (from uniprot_primary mapping)",
+    "ec_number": "ec_number/ecnumber"
+  },
+  "stats": {
+    "raw_candidates": 412802,
+    "after_uniprot_expand": 445723,
+    "valid_seed_triplets": 85,
+    "generated_before_dedup": 221,
+    "generated_after_global_dedup": 0,
+    "completion_counts": {
+      "C_substrate_product_to_enzyme": 136
+    },
+    "final_dataset_size": 0
+  },
+  "filtered_reasons": {
+    "missing_substrate_smiles": 414562,
+    "missing_product_smiles": 414562,
+    "missing_enzyme_sequence": 411950
+  },
+  "completion_source_distribution": {
+    "rhea": 99,
+    "enzymap": 37
+  },
+  "dedup_hit_sources": {
+    "against_existing_catalogs": 221
+  },
+  "expansion_report_context": {
+    "missing_rows_count": 25754
+  }
+}

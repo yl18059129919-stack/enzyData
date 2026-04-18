@@ -1,0 +1,12 @@
+{
+  "total_input_rows": 81,
+  "metadata_completed": 81,
+  "dropped_no_reaction_id": 0,
+  "dropped_no_sequence_match": 0,
+  "filled_fields": {
+    "candidate_sites": 27,
+    "true_site": 27,
+    "uniprot_primary": 0,
+    "reaction": 0
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "total_structures": 11101,
+  "valid_samples": 9162,
+  "filtered_missing_files": 2,
+  "filtered_invalid_smiles": 1797,
+  "filtered_cofactor": 1,
+  "filtered_invalid_sequence": 0,
+  "deduplicated": 139
+}

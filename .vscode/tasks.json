@@ -1,0 +1,517 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "run-triplet-expansion-2026-04-01",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"expand_triplets_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "run-kegg-strict-50",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"kegg_strict_expand_2026_04_01.py",
+				"--batch_size",
+				"50",
+				"--max_genes_per_ec",
+				"2"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "run-kegg-strict-500",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"kegg_strict_expand_2026_04_01.py",
+				"--batch_size",
+				"500",
+				"--max_genes_per_ec",
+				"2"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "run-kegg-strict-50-v2",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"kegg_strict_expand_2026_04_01.py",
+				"--batch_size",
+				"50",
+				"--max_genes_per_ec",
+				"1"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "run-kegg-strict-500-v2",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"kegg_strict_expand_2026_04_01.py",
+				"--batch_size",
+				"500",
+				"--max_genes_per_ec",
+				"1"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "run-kegg-strict-50-v2",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"kegg_strict_expand_2026_04_01.py",
+				"--batch_size",
+				"50",
+				"--max_genes_per_ec",
+				"2"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "run-kegg-strict-500-v2",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"kegg_strict_expand_2026_04_01.py",
+				"--batch_size",
+				"500",
+				"--max_genes_per_ec",
+				"1"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "run-kegg-strict-2000-v2",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"kegg_strict_expand_2026_04_01.py",
+				"--batch_size",
+				"2000",
+				"--max_genes_per_ec",
+				"1"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "probe-kegg-api",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"-c",
+				"import requests;u='https://rest.kegg.jp/get/hsa:124';r=requests.get(u,timeout=(2,5));print(r.status_code);print((r.text or '')[:120])"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "probe-kegg-api-file",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"_probe_kegg_api.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "probe-kegg-api-modes",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"_probe_kegg_api.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "probe-genomejp-api",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"-c",
+				"import requests;u='https://rest.genome.jp/get/hsa:124';\ntry:\n r=requests.get(u,timeout=(2,5));print(r.status_code);print((r.text or '')[:120])\nexcept Exception as e:\n print('err',repr(e))"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "run-sabio-strict-full-1000",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"sabio_strict_expand_2026_04_01.py",
+				"--batch_size",
+				"1000",
+				"--full_run"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "run-sabio-triplet-convert-strict",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"convert_sabio_triplets_to_strict_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "run-sabio-triplet-convert-strict-fast",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"convert_sabio_triplets_to_strict_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-test-echo",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"echo",
+				"hello_task"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-test-python",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"--version"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-run-convert-sabio-strict",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"convert_sabio_triplets_to_strict_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-stop-old-convert",
+			"type": "shell",
+			"command": "Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -like '*convert_sabio_triplets_to_strict_2026_04_01.py*' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force; Write-Host ('stopped ' + $_.ProcessId) }",
+			"isBackground": false
+		},
+		{
+			"label": "task-run-convert-sabio-strict-fast2",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"convert_sabio_triplets_to_strict_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-check-convert-outputs",
+			"type": "shell",
+			"command": "$out='sabio_triplets_converted_strict.csv'; $rep='sabio_triplets_conversion_report.json'; Write-Host ('out_exists=' + (Test-Path $out)); if (Test-Path $out) { $rows=(Import-Csv $out).Count; $hdr=((Get-Content $out -First 1)); Write-Host ('out_rows=' + $rows); Write-Host ('out_header=' + $hdr) }; Write-Host ('report_exists=' + (Test-Path $rep)); if (Test-Path $rep) { Get-Content $rep -Raw }",
+			"isBackground": false
+		},
+		{
+			"label": "task-run-convert-sabio-with-cache",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"convert_sabio_triplets_to_strict_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-verify-smiles-cache-and-outputs",
+			"type": "shell",
+			"command": "$files=@('sabio_triplets_converted_strict.csv','sabio_triplets_conversion_report.json','smiles_cache/smiles_cache.db','smiles_cache/smiles_cache.json','smiles_cache/smiles_cache_fail.json'); foreach($f in $files){ Write-Host ($f + '=' + (Test-Path $f)) }; if (Test-Path 'sabio_triplets_converted_strict.csv') { Write-Host ('out_rows=' + (Import-Csv 'sabio_triplets_converted_strict.csv').Count) }",
+			"isBackground": false
+		},
+		{
+			"label": "task-run-convert-sabio-secondary-evidence",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"convert_sabio_triplets_to_strict_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-run-convert-sabio-secondary-evidence-v2",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"convert_sabio_triplets_to_strict_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-run-convert-sabio-secondary-evidence-v3",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"convert_sabio_triplets_to_strict_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-verify-secondary-fields",
+			"type": "shell",
+			"command": "$out='sabio_triplets_converted_strict.csv'; Write-Host ('exists=' + (Test-Path $out)); if (Test-Path $out) { $rows=Import-Csv $out; Write-Host ('rows=' + $rows.Count); Write-Host ('has_duplicate_level=' + ($rows[0].PSObject.Properties.Name -contains 'duplicate_level')); Write-Host ('has_evidence_count=' + ($rows[0].PSObject.Properties.Name -contains 'evidence_count')); $p=($rows | Where-Object { $_.duplicate_level -eq 'primary' }).Count; $s=($rows | Where-Object { $_.duplicate_level -eq 'secondary' }).Count; Write-Host ('primary=' + $p); Write-Host ('secondary=' + $s) }",
+			"isBackground": false
+		},
+		{
+			"label": "task-inspect-dedup-input",
+			"type": "shell",
+			"command": "$p='sabio_triplets_converted_strict.csv'; Write-Host ('exists=' + (Test-Path $p)); if (Test-Path $p) { $rows=Import-Csv $p; Write-Host ('rows=' + $rows.Count); if ($rows.Count -gt 0) { $cols=$rows[0].PSObject.Properties.Name; Write-Host ('has_sub=' + ($cols -contains 'substrate_smiles')); Write-Host ('has_enzyme=' + ($cols -contains 'enzyme')); Write-Host ('has_prod=' + ($cols -contains 'product_smiles')); Write-Host ('has_reaction=' + ($cols -contains 'reaction_id_raw')); Write-Host ('has_source_dataset=' + ($cols -contains 'source_dataset')) } }",
+			"isBackground": false
+		},
+		{
+			"label": "task-run-dedup-evidence",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"dedup_triplets_with_evidence_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-run-dedup-evidence-v2",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"dedup_triplets_with_evidence_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-verify-dedup-outputs",
+			"type": "shell",
+			"command": "$f1='sabio_triplets_dedup_primary.csv'; $f2='sabio_triplets_with_evidence.csv'; $r='sabio_triplets_dedup_report.json'; Write-Host ('f1=' + (Test-Path $f1)); if (Test-Path $f1) { Write-Host ('f1_rows=' + (Import-Csv $f1).Count) }; Write-Host ('f2=' + (Test-Path $f2)); if (Test-Path $f2) { Write-Host ('f2_rows=' + (Import-Csv $f2).Count) }; Write-Host ('report=' + (Test-Path $r)); if (Test-Path $r) { Get-Content $r -Raw }",
+			"isBackground": false
+		},
+		{
+			"label": "task-inspect-final-inputs",
+			"type": "shell",
+			"command": "$files=@('sabio_triplets_dedup_primary.csv','sabio_triplets_with_evidence.csv','enzyme_registry_final_updated.csv','reaction_linkage_enriched.csv','C:\\Users\\YangLu\\Desktop\\selectivity_moe_trainable\\v1\\selectivity_moe_trainable_catalog.csv'); foreach($f in $files){ Write-Host ('file=' + $f + ' exists=' + (Test-Path $f)); if(Test-Path $f){ $rows=Import-Csv $f; Write-Host ('rows=' + $rows.Count); if($rows.Count -gt 0){ $cols=$rows[0].PSObject.Properties.Name; Write-Host ('cols=' + ($cols -join '|')) } } ; Write-Host '---' }",
+			"isBackground": false
+		},
+		{
+			"label": "task-run-final-align-sabio",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"build_sabio_final_aligned_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-verify-final-align-outputs",
+			"type": "shell",
+			"command": "$out='sabio_triplets_final_aligned_2026-04-01.csv'; $rep='sabio_triplets_final_aligned_report_2026-04-01.json'; $src='sabio_triplets_dedup_primary.csv'; Write-Host ('out_exists=' + (Test-Path $out)); if (Test-Path $out) { $rows=Import-Csv $out; Write-Host ('out_rows=' + $rows.Count); $hdr=(Get-Content $out -First 1); Write-Host ('out_header=' + $hdr) }; Write-Host ('src_rows=' + ((Import-Csv $src).Count)); Write-Host ('report_exists=' + (Test-Path $rep)); if (Test-Path $rep) { Get-Content $rep -Raw }",
+			"isBackground": false
+		},
+		{
+			"label": "task-inspect-final-fixed-input",
+			"type": "shell",
+			"command": "$p='sabio_triplets_final_aligned_2026-04-01.csv'; Write-Host ('exists=' + (Test-Path $p)); if (Test-Path $p) { $rows=Import-Csv $p; Write-Host ('rows=' + $rows.Count); if ($rows.Count -gt 0) { $cols=$rows[0].PSObject.Properties.Name; Write-Host ('cols=' + ($cols -join '|')); $rows | Select-Object -First 3 | ConvertTo-Json -Depth 3 } }",
+			"isBackground": false
+		},
+		{
+			"label": "task-run-fix-final-aligned",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"fix_sabio_triplets_final_aligned_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-verify-fixed-final",
+			"type": "shell",
+			"command": "$out='sabio_triplets_final_aligned_FIXED.csv'; $rep='sabio_triplets_final_aligned_FIXED_report.json'; Write-Host ('out_exists=' + (Test-Path $out)); if (Test-Path $out) { $rows=Import-Csv $out; Write-Host ('out_rows=' + $rows.Count); if ($rows.Count -gt 0) { $r=$rows[0]; Write-Host ('enzyme_sample=' + $r.enzyme.Substring(0,[Math]::Min(20,$r.enzyme.Length))); Write-Host ('reaction_sample=' + $r.reaction); Write-Host ('sequence_source_sample=' + $r.sequence_source) } }; Write-Host ('report_exists=' + (Test-Path $rep)); if (Test-Path $rep) { Get-Content $rep -Raw }",
+			"isBackground": false
+		},
+		{
+			"label": "task-run-fix-final-aligned-v2",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"fix_sabio_triplets_final_aligned_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-stop-fix-final",
+			"type": "shell",
+			"command": "Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -like '*fix_sabio_triplets_final_aligned_2026_04_01.py*' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force; Write-Host ('stopped ' + $_.ProcessId) }",
+			"isBackground": false
+		},
+		{
+			"label": "task-run-fix-final-aligned-v3",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"fix_sabio_triplets_final_aligned_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-verify-fixed-final-v3",
+			"type": "shell",
+			"command": "$out='sabio_triplets_final_aligned_FIXED.csv'; $rep='sabio_triplets_final_aligned_FIXED_report.json'; Write-Host ('out_exists=' + (Test-Path $out)); if (Test-Path $out) { Write-Host ('out_rows=' + (Import-Csv $out).Count) }; Write-Host ('report_exists=' + (Test-Path $rep)); if (Test-Path $rep) { Get-Content $rep -Raw }",
+			"isBackground": false
+		},
+		{
+			"label": "task-run-recover-final-aligned",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"recover_sabio_triplets_final_aligned_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-verify-recovered-final",
+			"type": "shell",
+			"command": "$out='sabio_triplets_final_aligned_RECOVERED.csv'; $rep='sabio_triplets_final_aligned_RECOVERED_report.json'; Write-Host ('out_exists=' + (Test-Path $out)); if (Test-Path $out) { $rows=Import-Csv $out; Write-Host ('out_rows=' + $rows.Count); if ($rows.Count -gt 0) { $r=$rows[0]; Write-Host ('enzyme_len=' + $r.enzyme.Length); Write-Host ('sub_status=' + $r.substrate_smiles_status + ';prod_status=' + $r.product_smiles_status) } }; Write-Host ('report_exists=' + (Test-Path $rep)); if (Test-Path $rep) { Get-Content $rep -Raw }",
+			"isBackground": false
+		},
+		{
+			"label": "task-run-recover-final-aligned-v2",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"recover_sabio_triplets_final_aligned_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-debug-recover-overlap",
+			"type": "shell",
+			"command": "$a=Import-Csv 'sabio_triplets_final_aligned_2026-04-01.csv'; $b=Import-Csv 'sabio_triplets_dedup_primary.csv'; $ra=$a | ForEach-Object { $_.reaction_id } | Where-Object { $_ -and $_.Trim() -ne '' } | Sort-Object -Unique; $rb=$b | ForEach-Object { $_.reaction_id_raw } | Where-Object { $_ -and $_.Trim() -ne '' } | Sort-Object -Unique; $set=[System.Collections.Generic.HashSet[string]]::new(); $rb | ForEach-Object { [void]$set.Add($_) }; $hit=0; $ra | ForEach-Object { if($set.Contains($_)){ $hit++ } }; Write-Host ('a_rows=' + $a.Count); Write-Host ('b_rows=' + $b.Count); Write-Host ('a_reaction_ids=' + $ra.Count); Write-Host ('b_reaction_ids=' + $rb.Count); Write-Host ('overlap=' + $hit); $a | Select-Object -First 3 reaction_id,substrate_smiles,product_smiles | ConvertTo-Json -Depth 3",
+			"isBackground": false
+		},
+		{
+			"label": "task-run-recover-final-aligned-v3",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"recover_sabio_triplets_final_aligned_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-stop-recover-final",
+			"type": "shell",
+			"command": "Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -like '*recover_sabio_triplets_final_aligned_2026_04_01.py*' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force; Write-Host ('stopped ' + $_.ProcessId) }",
+			"isBackground": false
+		},
+		{
+			"label": "task-run-recover-final-aligned-v4",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"recover_sabio_triplets_final_aligned_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-stop-recover-final-v4",
+			"type": "shell",
+			"command": "Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -like '*recover_sabio_triplets_final_aligned_2026_04_01.py*' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force; Write-Host ('stopped ' + $_.ProcessId) }",
+			"isBackground": false
+		},
+		{
+			"label": "task-verify-recovered-final-v4",
+			"type": "shell",
+			"command": "$out='sabio_triplets_final_aligned_RECOVERED.csv'; $rep='sabio_triplets_final_aligned_RECOVERED_report.json'; Write-Host ('out_exists=' + (Test-Path $out)); if (Test-Path $out) { $rows=Import-Csv $out; Write-Host ('out_rows=' + $rows.Count) }; Write-Host ('report_exists=' + (Test-Path $rep)); if (Test-Path $rep) { Get-Content $rep -Raw }",
+			"isBackground": false
+		},
+		{
+			"label": "task-debug-recover-error",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe recover_sabio_triplets_final_aligned_2026_04_01.py 2>&1 | Tee-Object -FilePath recover_final_debug.log",
+			"isBackground": false
+		},
+		{
+			"label": "task-stop-recover-debug",
+			"type": "shell",
+			"command": "Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -like '*recover_sabio_triplets_final_aligned_2026_04_01.py*' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force; Write-Host ('stopped ' + $_.ProcessId) }",
+			"isBackground": false
+		},
+		{
+			"label": "task-run-recover-final-aligned-v5",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"recover_sabio_triplets_final_aligned_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-run-recover-final-aligned-v6",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"recover_sabio_triplets_final_aligned_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-stop-recover-v6",
+			"type": "shell",
+			"command": "Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -like '*recover_sabio_triplets_final_aligned_2026_04_01.py*' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force; Write-Host ('stopped ' + $_.ProcessId) }",
+			"isBackground": false
+		},
+		{
+			"label": "task-run-recover-final-aligned-v7",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"recover_sabio_triplets_final_aligned_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-verify-recovered-final-v7",
+			"type": "shell",
+			"command": "$out='sabio_triplets_final_aligned_RECOVERED.csv'; $rep='sabio_triplets_final_aligned_RECOVERED_report.json'; Write-Host ('out_exists=' + (Test-Path $out)); if (Test-Path $out) { Write-Host ('out_rows=' + (Import-Csv $out).Count) }; Write-Host ('report_exists=' + (Test-Path $rep)); if (Test-Path $rep) { Get-Content $rep -Raw }",
+			"isBackground": false
+		},
+		{
+			"label": "task-inspect-smiles-fix-input",
+			"type": "shell",
+			"command": "$p='sabio_triplets_final_aligned_RECOVERED.csv'; Write-Host ('exists=' + (Test-Path $p)); if (Test-Path $p) { $rows=Import-Csv $p; Write-Host ('rows=' + $rows.Count); if($rows.Count -gt 0){ $cols=$rows[0].PSObject.Properties.Name; Write-Host ('cols=' + ($cols -join '|')); $rows | Select-Object -First 2 | ConvertTo-Json -Depth 3 } }",
+			"isBackground": false
+		},
+		{
+			"label": "task-inspect-smiles-fix-input-v2",
+			"type": "shell",
+			"command": "$p='sabio_triplets_final_aligned_RECOVERED.csv'; Write-Host ('exists=' + (Test-Path $p)); if (Test-Path $p) { $rows=Import-Csv $p; Write-Host ('rows=' + $rows.Count); if($rows.Count -gt 0){ $cols=$rows[0].PSObject.Properties.Name; Write-Host ('cols=' + ($cols -join '|')); $rows | Select-Object -First 2 | ConvertTo-Json -Depth 3 } }",
+			"isBackground": false
+		},
+		{
+			"label": "task-run-fix-only-smiles",
+			"type": "shell",
+			"command": ".venv\\Scripts\\python.exe",
+			"args": [
+				"fix_only_smiles_fields_2026_04_01.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "task-verify-smiles-only-fix-output",
+			"type": "shell",
+			"command": "$in='sabio_triplets_final_aligned_RECOVERED.csv'; $out='sabio_triplets_final_aligned_SMILES_FIXED.csv'; $rep='sabio_triplets_final_aligned_SMILES_FIXED_report.json'; Write-Host ('out_exists=' + (Test-Path $out)); if(Test-Path $out){ $h1=Get-Content $in -First 1; $h2=Get-Content $out -First 1; Write-Host ('header_same=' + ($h1 -eq $h2)); Write-Host ('out_rows=' + (Import-Csv $out).Count) }; Write-Host ('report_exists=' + (Test-Path $rep)); if(Test-Path $rep){ Get-Content $rep -Raw }",
+			"isBackground": false
+		}
+	]
+}

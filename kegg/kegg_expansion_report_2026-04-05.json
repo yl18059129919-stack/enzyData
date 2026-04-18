@@ -1,0 +1,24 @@
+{
+  "total_reactions": 33124,
+  "valid_triplets": 1906,
+  "missing_product_pairs": 1364,
+  "source_usage": {
+    "sequence": {
+      "kegg_rest_api": 0,
+      "gene_cache": 37359,
+      "genome_rest_api": 894
+    },
+    "smiles": {
+      "pubchem_cache": 0,
+      "pubchem_api": 0,
+      "local_name_map": 9957
+    }
+  },
+  "filtered": {
+    "missing_smiles": 44102,
+    "missing_sequence": 71530,
+    "cofactor_removed": 25138,
+    "ambiguous": 16068,
+    "deduplicated": 4524
+  }
+}

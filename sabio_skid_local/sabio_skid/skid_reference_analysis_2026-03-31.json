@@ -1,0 +1,1748 @@
+{
+  "total_rows": 25456,
+  "rows_with_references": 25456,
+  "rows_with_pmid": 23751,
+  "rows_with_doi": 0,
+  "rows_with_any_identifier": 23751,
+  "unique_pmids": 3625,
+  "unique_dois": 0,
+  "top_pmids": [
+    {
+      "pmid": "18092808",
+      "count": 201,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_4569",
+          "sheet": "kcat_dataset",
+          "substrate": "(R)-2-naphthylglycolate",
+          "substrate_smiles": "C1=C(C=CC2=CC=CC=C12)[C@H](C(=O)[O-])O",
+          "uniprot_id": "P11444",
+          "ec_number": "5.1.2.2",
+          "reference": "Bourque, J.R.,Bearne, S.L., Mutational analysis of the active site flap (20s loop) of mandelate racemase, Biochemistry, 2008, 566-578, 47, PMID: 18092808"
+        },
+        {
+          "entry_id": "SKiD_kcat_4570",
+          "sheet": "kcat_dataset",
+          "substrate": "(R)-2-naphtylglycolate",
+          "substrate_smiles": "C1=CC=C2C=C(C=CC2=C1)[C@H](C(=O)O)O",
+          "uniprot_id": "P11444",
+          "ec_number": "5.1.2.2",
+          "reference": "Bourque, J.R.,Bearne, S.L., Mutational analysis of the active site flap (20s loop) of mandelate racemase, Biochemistry, 2008, 566-578, 47, PMID: 18092808"
+        },
+        {
+          "entry_id": "SKiD_kcat_4580",
+          "sheet": "kcat_dataset",
+          "substrate": "(R)-mandelate",
+          "substrate_smiles": "C([C@H](O)C1=CC=CC=C1)(=O)[O-]",
+          "uniprot_id": "P11444",
+          "ec_number": "5.1.2.2",
+          "reference": "Bourque, J.R.,Bearne, S.L., Mutational analysis of the active site flap (20s loop) of mandelate racemase, Biochemistry, 2008, 566-578, 47, PMID: 18092808"
+        },
+        {
+          "entry_id": "SKiD_kcat_4581",
+          "sheet": "kcat_dataset",
+          "substrate": "(S)-2-naphthylglycolate",
+          "substrate_smiles": "C1=C(C=CC2=CC=CC=C12)[C@@H](C(=O)[O-])O",
+          "uniprot_id": "P11444",
+          "ec_number": "5.1.2.2",
+          "reference": "Bourque, J.R.,Bearne, S.L., Mutational analysis of the active site flap (20s loop) of mandelate racemase, Biochemistry, 2008, 566-578, 47, PMID: 18092808"
+        },
+        {
+          "entry_id": "SKiD_kcat_8066",
+          "sheet": "kcat_dataset",
+          "substrate": "(R)-2-naphthylglycolate",
+          "substrate_smiles": "C1=C(C=CC2=CC=CC=C12)[C@H](C(=O)[O-])O",
+          "uniprot_id": "P11444",
+          "ec_number": "5.1.2.2",
+          "reference": "Bourque, J.R.,Bearne, S.L., Mutational analysis of the active site flap (20s loop) of mandelate racemase, Biochemistry, 2008, 566-578, 47, PMID: 18092808"
+        }
+      ]
+    },
+    {
+      "pmid": "25044660",
+      "count": 163,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_4218",
+          "sheet": "kcat_dataset",
+          "substrate": "mandelonitrile",
+          "substrate_smiles": "C(C(O)C1=CC=CC=C1)#N",
+          "uniprot_id": "P52704",
+          "ec_number": "4.1.2.47",
+          "reference": "von Langermann, J.,Nedrud, D.M.,Kazlauskas, R.J., Increasing the reaction rate of hydroxynitrile lyase from Hevea brasiliensis toward mandelonitrile by copying active site residues from an esterase that accepts aromatic esters, ChemBioChem, 2014, 1931-1938, 15, PMID: 25044660"
+        },
+        {
+          "entry_id": "SKiD_kcat_4219",
+          "sheet": "kcat_dataset",
+          "substrate": "rac-mandelonitrile",
+          "substrate_smiles": "C(C(O)C1=CC=CC=C1)#N",
+          "uniprot_id": "P52704",
+          "ec_number": "4.1.2.47",
+          "reference": "von Langermann, J.,Nedrud, D.M.,Kazlauskas, R.J., Increasing the reaction rate of hydroxynitrile lyase from Hevea brasiliensis toward mandelonitrile by copying active site residues from an esterase that accepts aromatic esters, ChemBioChem, 2014, 1931-1938, 15, PMID: 25044660"
+        },
+        {
+          "entry_id": "SKiD_kcat_4220",
+          "sheet": "kcat_dataset",
+          "substrate": "2-nitro-1-phenylethanol",
+          "substrate_smiles": "[N+](=O)([O-])CC(O)C1=CC=CC=C1",
+          "uniprot_id": "P52704",
+          "ec_number": "4.1.2.47",
+          "reference": "von Langermann, J.,Nedrud, D.M.,Kazlauskas, R.J., Increasing the reaction rate of hydroxynitrile lyase from Hevea brasiliensis toward mandelonitrile by copying active site residues from an esterase that accepts aromatic esters, ChemBioChem, 2014, 1931-1938, 15, PMID: 25044660"
+        },
+        {
+          "entry_id": "SKiD_kcat_4221",
+          "sheet": "kcat_dataset",
+          "substrate": "rac-2-nitro-1-phenylethanol",
+          "substrate_smiles": "[N+](=O)([O-])CC(O)C1=CC=CC=C1",
+          "uniprot_id": "P52704",
+          "ec_number": "4.1.2.47",
+          "reference": "von Langermann, J.,Nedrud, D.M.,Kazlauskas, R.J., Increasing the reaction rate of hydroxynitrile lyase from Hevea brasiliensis toward mandelonitrile by copying active site residues from an esterase that accepts aromatic esters, ChemBioChem, 2014, 1931-1938, 15, PMID: 25044660"
+        },
+        {
+          "entry_id": "SKiD_kcat_7682",
+          "sheet": "kcat_dataset",
+          "substrate": "rac-mandelonitrile",
+          "substrate_smiles": "C(C(O)C1=CC=CC=C1)#N",
+          "uniprot_id": "P52704",
+          "ec_number": "4.1.2.47",
+          "reference": "von Langermann, J.,Nedrud, D.M.,Kazlauskas, R.J., Increasing the reaction rate of hydroxynitrile lyase from Hevea brasiliensis toward mandelonitrile by copying active site residues from an esterase that accepts aromatic esters, ChemBioChem, 2014, 1931-1938, 15, PMID: 25044660"
+        }
+      ]
+    },
+    {
+      "pmid": "19588068",
+      "count": 150,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_4",
+          "sheet": "kcat_dataset",
+          "substrate": "(R)-2-pentanol",
+          "substrate_smiles": "C[C@H](CCC)O",
+          "uniprot_id": "P39462",
+          "ec_number": "1.1.1.1",
+          "reference": "Pennacchio, A.,Esposito, L.,Zagari, A.,Rossi, M.,Raia, C.A., Role of Tryptophan 95 in substrate specificity and structural stability of Sulfolobus solfataricus alcohol dehydrogenase, Extremophiles, 2009, 751-761, 13, PMID: 19588068"
+        },
+        {
+          "entry_id": "SKiD_kcat_5",
+          "sheet": "kcat_dataset",
+          "substrate": "(R)-2-butanol",
+          "substrate_smiles": "C[C@H](CC)O",
+          "uniprot_id": "P39462",
+          "ec_number": "1.1.1.1",
+          "reference": "Pennacchio, A.,Esposito, L.,Zagari, A.,Rossi, M.,Raia, C.A., Role of Tryptophan 95 in substrate specificity and structural stability of Sulfolobus solfataricus alcohol dehydrogenase, Extremophiles, 2009, 751-761, 13, PMID: 19588068"
+        },
+        {
+          "entry_id": "SKiD_kcat_6",
+          "sheet": "kcat_dataset",
+          "substrate": "3-Pentanol",
+          "substrate_smiles": "CCC(CC)O",
+          "uniprot_id": "P39462",
+          "ec_number": "1.1.1.1",
+          "reference": "Pennacchio, A.,Esposito, L.,Zagari, A.,Rossi, M.,Raia, C.A., Role of Tryptophan 95 in substrate specificity and structural stability of Sulfolobus solfataricus alcohol dehydrogenase, Extremophiles, 2009, 751-761, 13, PMID: 19588068"
+        },
+        {
+          "entry_id": "SKiD_kcat_7",
+          "sheet": "kcat_dataset",
+          "substrate": "(S)-2-pentanol",
+          "substrate_smiles": "C[C@@H](CCC)O",
+          "uniprot_id": "P39462",
+          "ec_number": "1.1.1.1",
+          "reference": "Pennacchio, A.,Esposito, L.,Zagari, A.,Rossi, M.,Raia, C.A., Role of Tryptophan 95 in substrate specificity and structural stability of Sulfolobus solfataricus alcohol dehydrogenase, Extremophiles, 2009, 751-761, 13, PMID: 19588068"
+        },
+        {
+          "entry_id": "SKiD_kcat_8",
+          "sheet": "kcat_dataset",
+          "substrate": "1-Heptanol",
+          "substrate_smiles": "C(CCCCCC)O",
+          "uniprot_id": "P39462",
+          "ec_number": "1.1.1.1",
+          "reference": "Pennacchio, A.,Esposito, L.,Zagari, A.,Rossi, M.,Raia, C.A., Role of Tryptophan 95 in substrate specificity and structural stability of Sulfolobus solfataricus alcohol dehydrogenase, Extremophiles, 2009, 751-761, 13, PMID: 19588068"
+        }
+      ]
+    },
+    {
+      "pmid": "23071108",
+      "count": 144,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_648",
+          "sheet": "kcat_dataset",
+          "substrate": "4-hydroquinone",
+          "substrate_smiles": "C1=CC(=CC=C1O)O",
+          "uniprot_id": "O94753",
+          "ec_number": "1.11.1.16",
+          "reference": "Morales, M.,Mate, M.J.,Romero, A.,Martinez, M.J.,Martinez, A.T.,Ruiz-Duenas, F.J., Two oxidation sites for low redox potential substrates: a directed mutagenesis, kinetic, and crystallographic study on Pleurotus eryngii versatile peroxidase. J. Biol, Chem., 2012, 41053-41067, 287, PMID: 23071108"
+        },
+        {
+          "entry_id": "SKiD_kcat_649",
+          "sheet": "kcat_dataset",
+          "substrate": "2,6-dimethoxyphenol",
+          "substrate_smiles": "COC1=C(C(=CC=C1)OC)O",
+          "uniprot_id": "O94753",
+          "ec_number": "1.11.1.16",
+          "reference": "Morales, M.,Mate, M.J.,Romero, A.,Martinez, M.J.,Martinez, A.T.,Ruiz-Duenas, F.J., Two oxidation sites for low redox potential substrates: a directed mutagenesis, kinetic, and crystallographic study on Pleurotus eryngii versatile peroxidase. J. Biol, Chem., 2012, 41053-41067, 287, PMID: 23071108"
+        },
+        {
+          "entry_id": "SKiD_kcat_653",
+          "sheet": "kcat_dataset",
+          "substrate": "guaiacol",
+          "substrate_smiles": "C=1(C(O)=CC=CC1)OC",
+          "uniprot_id": "O94753",
+          "ec_number": "1.11.1.16",
+          "reference": "Morales, M.,Mate, M.J.,Romero, A.,Martinez, M.J.,Martinez, A.T.,Ruiz-Duenas, F.J., Two oxidation sites for low redox potential substrates: a directed mutagenesis, kinetic, and crystallographic study on Pleurotus eryngii versatile peroxidase. J. Biol, Chem., 2012, 41053-41067, 287, PMID: 23071108"
+        },
+        {
+          "entry_id": "SKiD_kcat_654",
+          "sheet": "kcat_dataset",
+          "substrate": "catechol",
+          "substrate_smiles": "C=1(O)C(O)=CC=CC1",
+          "uniprot_id": "O94753",
+          "ec_number": "1.11.1.16",
+          "reference": "Morales, M.,Mate, M.J.,Romero, A.,Martinez, M.J.,Martinez, A.T.,Ruiz-Duenas, F.J., Two oxidation sites for low redox potential substrates: a directed mutagenesis, kinetic, and crystallographic study on Pleurotus eryngii versatile peroxidase. J. Biol, Chem., 2012, 41053-41067, 287, PMID: 23071108"
+        },
+        {
+          "entry_id": "SKiD_kcat_5402",
+          "sheet": "kcat_dataset",
+          "substrate": "catechol",
+          "substrate_smiles": "C=1(O)C(O)=CC=CC1",
+          "uniprot_id": "O94753",
+          "ec_number": "1.11.1.16",
+          "reference": "Morales, M.,Mate, M.J.,Romero, A.,Martinez, M.J.,Martinez, A.T.,Ruiz-Duenas, F.J., Two oxidation sites for low redox potential substrates: a directed mutagenesis, kinetic, and crystallographic study on Pleurotus eryngii versatile peroxidase. J. Biol, Chem., 2012, 41053-41067, 287, PMID: 23071108"
+        }
+      ]
+    },
+    {
+      "pmid": "29505688",
+      "count": 139,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_2520",
+          "sheet": "kcat_dataset",
+          "substrate": "D-talose",
+          "substrate_smiles": "O=C[C@@H](O)[C@@H](O)[C@@H](O)[C@H](O)CO",
+          "uniprot_id": "P51570",
+          "ec_number": "2.7.1.6",
+          "reference": "McAuley, M.,Mesa-Torres, N.,McFall, A.,Morris, S.,Huang, M.,Pey, A.L.,Timson, D.J., Improving the activity and stability of human galactokinase for therapeutic and biotechnological applications, ChemBioChem, 2018, 1088-1095, 19, PMID: 29505688"
+        },
+        {
+          "entry_id": "SKiD_kcat_2522",
+          "sheet": "kcat_dataset",
+          "substrate": "ATP",
+          "substrate_smiles": "C1=NC(=C2C(=N1)N(C=N2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O)N",
+          "uniprot_id": "P51570",
+          "ec_number": "2.7.1.6",
+          "reference": "McAuley, M.,Mesa-Torres, N.,McFall, A.,Morris, S.,Huang, M.,Pey, A.L.,Timson, D.J., Improving the activity and stability of human galactokinase for therapeutic and biotechnological applications, ChemBioChem, 2018, 1088-1095, 19, PMID: 29505688"
+        },
+        {
+          "entry_id": "SKiD_kcat_2523",
+          "sheet": "kcat_dataset",
+          "substrate": "alpha-D-galactose",
+          "substrate_smiles": "O[C@@H]1[C@H](O)[C@@H](O)[C@@H](O)[C@H](O1)CO",
+          "uniprot_id": "P51570",
+          "ec_number": "2.7.1.6",
+          "reference": "McAuley, M.,Mesa-Torres, N.,McFall, A.,Morris, S.,Huang, M.,Pey, A.L.,Timson, D.J., Improving the activity and stability of human galactokinase for therapeutic and biotechnological applications, ChemBioChem, 2018, 1088-1095, 19, PMID: 29505688"
+        },
+        {
+          "entry_id": "SKiD_kcat_2524",
+          "sheet": "kcat_dataset",
+          "substrate": "2-deoxy-D-galactose",
+          "substrate_smiles": "O=CC[C@@H](O)[C@@H](O)[C@H](O)CO",
+          "uniprot_id": "P51570",
+          "ec_number": "2.7.1.6",
+          "reference": "McAuley, M.,Mesa-Torres, N.,McFall, A.,Morris, S.,Huang, M.,Pey, A.L.,Timson, D.J., Improving the activity and stability of human galactokinase for therapeutic and biotechnological applications, ChemBioChem, 2018, 1088-1095, 19, PMID: 29505688"
+        },
+        {
+          "entry_id": "SKiD_kcat_6670",
+          "sheet": "kcat_dataset",
+          "substrate": "ATP",
+          "substrate_smiles": "C1=NC(=C2C(=N1)N(C=N2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O)N",
+          "uniprot_id": "P51570",
+          "ec_number": "2.7.1.6",
+          "reference": "McAuley, M.,Mesa-Torres, N.,McFall, A.,Morris, S.,Huang, M.,Pey, A.L.,Timson, D.J., Improving the activity and stability of human galactokinase for therapeutic and biotechnological applications, ChemBioChem, 2018, 1088-1095, 19, PMID: 29505688"
+        }
+      ]
+    },
+    {
+      "pmid": "18498253",
+      "count": 129,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_3729",
+          "sheet": "kcat_dataset",
+          "substrate": "nitrocefin",
+          "substrate_smiles": "C1C(=C(N2C(S1)C(C2=O)NC(=O)CC3=CC=CS3)C(=O)O)C=CC4=C(C=C(C=C4)[N+](=O)[O-])[N+](=O)[O-]",
+          "uniprot_id": "P26918",
+          "ec_number": "3.5.2.6",
+          "reference": "Bebrone, C.,Anne, C.,Kerff, F.,Garau, G.,De Vriendt, K.,Lantin, R.,Devreese, B.,Van Beeumen, J.,Dideberg, O.,Frere, J.,Galleni, M., Mutational analysis of the zinc- and substrate-binding sites in the CphA metallo-beta -lactamase from Aeromonas hydrophila. Biochem, J., 2008, 151-159, 414, PMID: 18498253"
+        },
+        {
+          "entry_id": "SKiD_kcat_3807",
+          "sheet": "kcat_dataset",
+          "substrate": "benzylpenicillin",
+          "substrate_smiles": "CC1(C(N2C(S1)C(C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C",
+          "uniprot_id": "P26918",
+          "ec_number": "3.5.2.6",
+          "reference": "Bebrone, C.,Anne, C.,Kerff, F.,Garau, G.,De Vriendt, K.,Lantin, R.,Devreese, B.,Van Beeumen, J.,Dideberg, O.,Frere, J.,Galleni, M., Mutational analysis of the zinc- and substrate-binding sites in the CphA metallo-beta -lactamase from Aeromonas hydrophila. Biochem, J., 2008, 151-159, 414, PMID: 18498253"
+        },
+        {
+          "entry_id": "SKiD_kcat_3808",
+          "sheet": "kcat_dataset",
+          "substrate": "Imipenem",
+          "substrate_smiles": "CC(C1C2CC(=C(N2C1=O)C(=O)O)SCCN=CN)O",
+          "uniprot_id": "P26918",
+          "ec_number": "3.5.2.6",
+          "reference": "Bebrone, C.,Anne, C.,Kerff, F.,Garau, G.,De Vriendt, K.,Lantin, R.,Devreese, B.,Van Beeumen, J.,Dideberg, O.,Frere, J.,Galleni, M., Mutational analysis of the zinc- and substrate-binding sites in the CphA metallo-beta -lactamase from Aeromonas hydrophila. Biochem, J., 2008, 151-159, 414, PMID: 18498253"
+        },
+        {
+          "entry_id": "SKiD_kcat_3809",
+          "sheet": "kcat_dataset",
+          "substrate": "cephaloridine",
+          "substrate_smiles": "C1C(=C(N2C(S1)C(C2=O)NC(=O)CC3=CC=CS3)C(=O)[O-])C[N+]4=CC=CC=C4",
+          "uniprot_id": "P26918",
+          "ec_number": "3.5.2.6",
+          "reference": "Bebrone, C.,Anne, C.,Kerff, F.,Garau, G.,De Vriendt, K.,Lantin, R.,Devreese, B.,Van Beeumen, J.,Dideberg, O.,Frere, J.,Galleni, M., Mutational analysis of the zinc- and substrate-binding sites in the CphA metallo-beta -lactamase from Aeromonas hydrophila. Biochem, J., 2008, 151-159, 414, PMID: 18498253"
+        },
+        {
+          "entry_id": "SKiD_kcat_3810",
+          "sheet": "kcat_dataset",
+          "substrate": "biapenem",
+          "substrate_smiles": "CC1C2C(C(=O)N2C(=C1SC3CN4C=NC=[N+]4C3)C(=O)[O-])C(C)O",
+          "uniprot_id": "P26918",
+          "ec_number": "3.5.2.6",
+          "reference": "Bebrone, C.,Anne, C.,Kerff, F.,Garau, G.,De Vriendt, K.,Lantin, R.,Devreese, B.,Van Beeumen, J.,Dideberg, O.,Frere, J.,Galleni, M., Mutational analysis of the zinc- and substrate-binding sites in the CphA metallo-beta -lactamase from Aeromonas hydrophila. Biochem, J., 2008, 151-159, 414, PMID: 18498253"
+        }
+      ]
+    },
+    {
+      "pmid": "15169773",
+      "count": 119,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_514",
+          "sheet": "kcat_dataset",
+          "substrate": "2-amino-p-cresol",
+          "substrate_smiles": "NC1=CC(=CC=C1O)C",
+          "uniprot_id": "P56216",
+          "ec_number": "1.1.3.38",
+          "reference": "van den Heuvel, R.H.,van den Berg, W.A.,Rovida, S.,van Berkel, W.J., Laboratory-evolved vanillyl-alcohol oxidase produces natural vanillin. J. Biol, Chem., 2004, 33492-33500, 279, PMID: 15169773"
+        },
+        {
+          "entry_id": "SKiD_kcat_515",
+          "sheet": "kcat_dataset",
+          "substrate": "creosol",
+          "substrate_smiles": "C=1(C(OC)=CC(C)=CC1)O",
+          "uniprot_id": "P56216",
+          "ec_number": "1.1.3.38",
+          "reference": "van den Heuvel, R.H.,van den Berg, W.A.,Rovida, S.,van Berkel, W.J., Laboratory-evolved vanillyl-alcohol oxidase produces natural vanillin. J. Biol, Chem., 2004, 33492-33500, 279, PMID: 15169773"
+        },
+        {
+          "entry_id": "SKiD_kcat_517",
+          "sheet": "kcat_dataset",
+          "substrate": "Vanillyl alcohol",
+          "substrate_smiles": "C(C1=CC(OC)=C(O)C=C1)O",
+          "uniprot_id": "P56216",
+          "ec_number": "1.1.3.38",
+          "reference": "van den Heuvel, R.H.,van den Berg, W.A.,Rovida, S.,van Berkel, W.J., Laboratory-evolved vanillyl-alcohol oxidase produces natural vanillin. J. Biol, Chem., 2004, 33492-33500, 279, PMID: 15169773"
+        },
+        {
+          "entry_id": "SKiD_kcat_518",
+          "sheet": "kcat_dataset",
+          "substrate": "eugenol",
+          "substrate_smiles": "C=1(C(O)=CC=C(CC=C)C1)OC",
+          "uniprot_id": "P56216",
+          "ec_number": "1.1.3.38",
+          "reference": "van den Heuvel, R.H.,van den Berg, W.A.,Rovida, S.,van Berkel, W.J., Laboratory-evolved vanillyl-alcohol oxidase produces natural vanillin. J. Biol, Chem., 2004, 33492-33500, 279, PMID: 15169773"
+        },
+        {
+          "entry_id": "SKiD_kcat_520",
+          "sheet": "kcat_dataset",
+          "substrate": "eugenol",
+          "substrate_smiles": "C=1(C(O)=CC=C(CC=C)C1)OC",
+          "uniprot_id": "P56216",
+          "ec_number": "1.1.3.38",
+          "reference": "van den Heuvel, R.H.,van den Berg, W.A.,Rovida, S.,van Berkel, W.J., Laboratory-evolved vanillyl-alcohol oxidase produces natural vanillin. J. Biol, Chem., 2004, 33492-33500, 279, PMID: 15169773"
+        }
+      ]
+    },
+    {
+      "pmid": "17145127",
+      "count": 99,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_1335",
+          "sheet": "kcat_dataset",
+          "substrate": "D-alanine",
+          "substrate_smiles": "N[C@H](C)C(=O)O",
+          "uniprot_id": "P80324",
+          "ec_number": "1.4.3.3",
+          "reference": "Boselli, A.,Piubelli, L.,Molla, G.,Pilone, M.S.,Pollegioni, L.,Sacchi, S., Investigating the role of active site residues of Rhodotorula gracilis D-amino acid oxidase on its substrate specificity, Biochimie, 2007, 360-368, 89, PMID: 17145127"
+        },
+        {
+          "entry_id": "SKiD_kcat_1336",
+          "sheet": "kcat_dataset",
+          "substrate": "D-arginine",
+          "substrate_smiles": "N[C@H](CCCNC(N)=N)C(=O)O",
+          "uniprot_id": "P80324",
+          "ec_number": "1.4.3.3",
+          "reference": "Boselli, A.,Piubelli, L.,Molla, G.,Pilone, M.S.,Pollegioni, L.,Sacchi, S., Investigating the role of active site residues of Rhodotorula gracilis D-amino acid oxidase on its substrate specificity, Biochimie, 2007, 360-368, 89, PMID: 17145127"
+        },
+        {
+          "entry_id": "SKiD_kcat_1340",
+          "sheet": "kcat_dataset",
+          "substrate": "cephalosporin C",
+          "substrate_smiles": "CC(=O)OCC1=C(N2C(C(C2=O)NC(=O)CCCC(C(=O)O)N)SC1)C(=O)O",
+          "uniprot_id": "P80324",
+          "ec_number": "1.4.3.3",
+          "reference": "Boselli, A.,Piubelli, L.,Molla, G.,Pilone, M.S.,Pollegioni, L.,Sacchi, S., Investigating the role of active site residues of Rhodotorula gracilis D-amino acid oxidase on its substrate specificity, Biochimie, 2007, 360-368, 89, PMID: 17145127"
+        },
+        {
+          "entry_id": "SKiD_kcat_1345",
+          "sheet": "kcat_dataset",
+          "substrate": "D-alanine",
+          "substrate_smiles": "N[C@H](C)C(=O)O",
+          "uniprot_id": "P00371",
+          "ec_number": "1.4.3.3",
+          "reference": "Boselli, A.,Piubelli, L.,Molla, G.,Pilone, M.S.,Pollegioni, L.,Sacchi, S., Investigating the role of active site residues of Rhodotorula gracilis D-amino acid oxidase on its substrate specificity, Biochimie, 2007, 360-368, 89, PMID: 17145127"
+        },
+        {
+          "entry_id": "SKiD_kcat_1346",
+          "sheet": "kcat_dataset",
+          "substrate": "D-alanine",
+          "substrate_smiles": "N[C@H](C)C(=O)O",
+          "uniprot_id": "P14920",
+          "ec_number": "1.4.3.3",
+          "reference": "Boselli, A.,Piubelli, L.,Molla, G.,Pilone, M.S.,Pollegioni, L.,Sacchi, S., Investigating the role of active site residues of Rhodotorula gracilis D-amino acid oxidase on its substrate specificity, Biochimie, 2007, 360-368, 89, PMID: 17145127"
+        }
+      ]
+    },
+    {
+      "pmid": "18083859",
+      "count": 94,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_972",
+          "sheet": "kcat_dataset",
+          "substrate": "ampicillin",
+          "substrate_smiles": "CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)N)C(=O)O)C",
+          "uniprot_id": "P18548",
+          "ec_number": "1.14.20.1",
+          "reference": "Goo, K.S.,Chua, C.S.,Sim, T.S., Relevant double mutations in bioengineered Streptomyces clavuligerus deacetoxycephalosporin C synthase result in higher binding specificities which improve penicillin bioconversion. Appl. Environ, Microbiol., 2008, 1167-1175, 74, PMID: 18083859"
+        },
+        {
+          "entry_id": "SKiD_kcat_5600",
+          "sheet": "kcat_dataset",
+          "substrate": "ampicillin",
+          "substrate_smiles": "CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)N)C(=O)O)C",
+          "uniprot_id": "P18548",
+          "ec_number": "1.14.20.1",
+          "reference": "Goo, K.S.,Chua, C.S.,Sim, T.S., Relevant double mutations in bioengineered Streptomyces clavuligerus deacetoxycephalosporin C synthase result in higher binding specificities which improve penicillin bioconversion. Appl. Environ, Microbiol., 2008, 1167-1175, 74, PMID: 18083859"
+        },
+        {
+          "entry_id": "SKiD_kcat_5601",
+          "sheet": "kcat_dataset",
+          "substrate": "ampicillin",
+          "substrate_smiles": "CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)N)C(=O)O)C",
+          "uniprot_id": "P18548",
+          "ec_number": "1.14.20.1",
+          "reference": "Goo, K.S.,Chua, C.S.,Sim, T.S., Relevant double mutations in bioengineered Streptomyces clavuligerus deacetoxycephalosporin C synthase result in higher binding specificities which improve penicillin bioconversion. Appl. Environ, Microbiol., 2008, 1167-1175, 74, PMID: 18083859"
+        },
+        {
+          "entry_id": "SKiD_kcat_5602",
+          "sheet": "kcat_dataset",
+          "substrate": "ampicillin",
+          "substrate_smiles": "CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)N)C(=O)O)C",
+          "uniprot_id": "P18548",
+          "ec_number": "1.14.20.1",
+          "reference": "Goo, K.S.,Chua, C.S.,Sim, T.S., Relevant double mutations in bioengineered Streptomyces clavuligerus deacetoxycephalosporin C synthase result in higher binding specificities which improve penicillin bioconversion. Appl. Environ, Microbiol., 2008, 1167-1175, 74, PMID: 18083859"
+        },
+        {
+          "entry_id": "SKiD_kcat_5603",
+          "sheet": "kcat_dataset",
+          "substrate": "ampicillin",
+          "substrate_smiles": "CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)N)C(=O)O)C",
+          "uniprot_id": "P18548",
+          "ec_number": "1.14.20.1",
+          "reference": "Goo, K.S.,Chua, C.S.,Sim, T.S., Relevant double mutations in bioengineered Streptomyces clavuligerus deacetoxycephalosporin C synthase result in higher binding specificities which improve penicillin bioconversion. Appl. Environ, Microbiol., 2008, 1167-1175, 74, PMID: 18083859"
+        }
+      ]
+    },
+    {
+      "pmid": "18361501",
+      "count": 94,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_2547",
+          "sheet": "kcat_dataset",
+          "substrate": "2'-deoxyadenosine",
+          "substrate_smiles": "[C@@H]1(C[C@H](O)[C@@H](CO)O1)N1C=NC=2C(N)=NC=NC12",
+          "uniprot_id": "P27707",
+          "ec_number": "2.7.1.74",
+          "reference": "Iyidogan, P.,Lutz, S., Systematic exploration of active site mutations on human deoxycytidine kinase substrate specificity, Biochemistry, 2008, 4711-4720, 47, PMID: 18361501"
+        },
+        {
+          "entry_id": "SKiD_kcat_2550",
+          "sheet": "kcat_dataset",
+          "substrate": "thymidine",
+          "substrate_smiles": "[C@@H]1(C[C@H](O)[C@@H](CO)O1)N1C(=O)NC(=O)C(C)=C1",
+          "uniprot_id": "P27707",
+          "ec_number": "2.7.1.74",
+          "reference": "Iyidogan, P.,Lutz, S., Systematic exploration of active site mutations on human deoxycytidine kinase substrate specificity, Biochemistry, 2008, 4711-4720, 47, PMID: 18361501"
+        },
+        {
+          "entry_id": "SKiD_kcat_2551",
+          "sheet": "kcat_dataset",
+          "substrate": "thymidine",
+          "substrate_smiles": "[C@@H]1(C[C@H](O)[C@@H](CO)O1)N1C(=O)NC(=O)C(C)=C1",
+          "uniprot_id": "P27707",
+          "ec_number": "2.7.1.74",
+          "reference": "Iyidogan, P.,Lutz, S., Systematic exploration of active site mutations on human deoxycytidine kinase substrate specificity, Biochemistry, 2008, 4711-4720, 47, PMID: 18361501"
+        },
+        {
+          "entry_id": "SKiD_kcat_2552",
+          "sheet": "kcat_dataset",
+          "substrate": "deoxycytidine",
+          "substrate_smiles": "[C@@H]1(C[C@H](O)[C@@H](CO)O1)N1C(=O)N=C(N)C=C1",
+          "uniprot_id": "P27707",
+          "ec_number": "2.7.1.74",
+          "reference": "Iyidogan, P.,Lutz, S., Systematic exploration of active site mutations on human deoxycytidine kinase substrate specificity, Biochemistry, 2008, 4711-4720, 47, PMID: 18361501"
+        },
+        {
+          "entry_id": "SKiD_kcat_2553",
+          "sheet": "kcat_dataset",
+          "substrate": "2'-deoxyguanosine",
+          "substrate_smiles": "[C@@H]1(C[C@H](O)[C@@H](CO)O1)N1C=NC=2C(=O)NC(N)=NC12",
+          "uniprot_id": "P27707",
+          "ec_number": "2.7.1.74",
+          "reference": "Iyidogan, P.,Lutz, S., Systematic exploration of active site mutations on human deoxycytidine kinase substrate specificity, Biochemistry, 2008, 4711-4720, 47, PMID: 18361501"
+        }
+      ]
+    },
+    {
+      "pmid": "16363798",
+      "count": 84,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_470",
+          "sheet": "kcat_dataset",
+          "substrate": "3-phospho-D-glycerate",
+          "substrate_smiles": "C(C(C(=O)O)O)OP(=O)(O)O",
+          "uniprot_id": "P0A9T0",
+          "ec_number": "1.1.1.95",
+          "reference": "Grant, G.A.,Hu, Z.,Xu, X.L., Identification of amino acid residues contributing to the mechanism of cooperativity in Escherichia coli D-3-phosphoglycerate dehydrogenase, Biochemistry, 2005, 16844-16852, 44, PMID: 16363798"
+        },
+        {
+          "entry_id": "SKiD_kcat_5184",
+          "sheet": "kcat_dataset",
+          "substrate": "3-phospho-D-glycerate",
+          "substrate_smiles": "C(C(C(=O)O)O)OP(=O)(O)O",
+          "uniprot_id": "P0A9T0",
+          "ec_number": "1.1.1.95",
+          "reference": "Grant, G.A.,Hu, Z.,Xu, X.L., Identification of amino acid residues contributing to the mechanism of cooperativity in Escherichia coli D-3-phosphoglycerate dehydrogenase, Biochemistry, 2005, 16844-16852, 44, PMID: 16363798"
+        },
+        {
+          "entry_id": "SKiD_kcat_5185",
+          "sheet": "kcat_dataset",
+          "substrate": "3-phospho-D-glycerate",
+          "substrate_smiles": "C(C(C(=O)O)O)OP(=O)(O)O",
+          "uniprot_id": "P0A9T0",
+          "ec_number": "1.1.1.95",
+          "reference": "Grant, G.A.,Hu, Z.,Xu, X.L., Identification of amino acid residues contributing to the mechanism of cooperativity in Escherichia coli D-3-phosphoglycerate dehydrogenase, Biochemistry, 2005, 16844-16852, 44, PMID: 16363798"
+        },
+        {
+          "entry_id": "SKiD_kcat_5186",
+          "sheet": "kcat_dataset",
+          "substrate": "3-phospho-D-glycerate",
+          "substrate_smiles": "C(C(C(=O)O)O)OP(=O)(O)O",
+          "uniprot_id": "P0A9T0",
+          "ec_number": "1.1.1.95",
+          "reference": "Grant, G.A.,Hu, Z.,Xu, X.L., Identification of amino acid residues contributing to the mechanism of cooperativity in Escherichia coli D-3-phosphoglycerate dehydrogenase, Biochemistry, 2005, 16844-16852, 44, PMID: 16363798"
+        },
+        {
+          "entry_id": "SKiD_kcat_5187",
+          "sheet": "kcat_dataset",
+          "substrate": "3-phospho-D-glycerate",
+          "substrate_smiles": "C(C(C(=O)O)O)OP(=O)(O)O",
+          "uniprot_id": "P0A9T0",
+          "ec_number": "1.1.1.95",
+          "reference": "Grant, G.A.,Hu, Z.,Xu, X.L., Identification of amino acid residues contributing to the mechanism of cooperativity in Escherichia coli D-3-phosphoglycerate dehydrogenase, Biochemistry, 2005, 16844-16852, 44, PMID: 16363798"
+        }
+      ]
+    },
+    {
+      "pmid": "19170545",
+      "count": 80,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_3002",
+          "sheet": "kcat_dataset",
+          "substrate": "linoleoyl-CoA",
+          "substrate_smiles": "C(CCCCCCC\\C=C/C\\C=C/CCCCC)(=O)SCCNC(CCNC([C@@H](C(COP(OP(OC[C@@H]1[C@H]([C@H]([C@@H](O1)N1C=NC=2C(N)=NC=NC12)O)OP(=O)(O)O)(=O)O)(=O)O)(C)C)O)=O)=O",
+          "uniprot_id": "Q9NPJ3",
+          "ec_number": "3.1.2.20",
+          "reference": "Cao, J.,Xu, H.,Zhao, H.,Gong, W.,Dunaway-Mariano, D., The mechanisms of human hotdog-fold thioesterase 2 (hTHEM2) substrate recognition and catalysis illuminated by a structure and function based analysis, Biochemistry, 2009, 1293-1304, 48, PMID: 19170545"
+        },
+        {
+          "entry_id": "SKiD_kcat_3003",
+          "sheet": "kcat_dataset",
+          "substrate": "palmitoleoyl-CoA",
+          "substrate_smiles": "C(CCCCCCC\\C=C/CCCCCC)(=O)SCCNC(CCNC([C@@H](C(COP(OP(OC[C@@H]1[C@H]([C@H]([C@@H](O1)N1C=NC=2C(N)=NC=NC12)O)OP(=O)(O)O)(=O)O)(=O)O)(C)C)O)=O)=O",
+          "uniprot_id": "Q9NPJ3",
+          "ec_number": "3.1.2.20",
+          "reference": "Cao, J.,Xu, H.,Zhao, H.,Gong, W.,Dunaway-Mariano, D., The mechanisms of human hotdog-fold thioesterase 2 (hTHEM2) substrate recognition and catalysis illuminated by a structure and function based analysis, Biochemistry, 2009, 1293-1304, 48, PMID: 19170545"
+        },
+        {
+          "entry_id": "SKiD_kcat_3004",
+          "sheet": "kcat_dataset",
+          "substrate": "n-decanoyl-CoA",
+          "substrate_smiles": "C(CCCCCCCCC)(=O)SCCNC(CCNC([C@@H](C(COP(OP(OC[C@@H]1[C@H]([C@H]([C@@H](O1)N1C=NC=2C(N)=NC=NC12)O)OP(=O)(O)O)(=O)O)(=O)O)(C)C)O)=O)=O",
+          "uniprot_id": "Q9NPJ3",
+          "ec_number": "3.1.2.20",
+          "reference": "Cao, J.,Xu, H.,Zhao, H.,Gong, W.,Dunaway-Mariano, D., The mechanisms of human hotdog-fold thioesterase 2 (hTHEM2) substrate recognition and catalysis illuminated by a structure and function based analysis, Biochemistry, 2009, 1293-1304, 48, PMID: 19170545"
+        },
+        {
+          "entry_id": "SKiD_kcat_3005",
+          "sheet": "kcat_dataset",
+          "substrate": "3,4-dihydroxyphenylacetyl-CoA",
+          "substrate_smiles": "OC=1C=C(C=CC1O)CC(=O)SCCNC(CCNC([C@@H](C(COP(OP(OC[C@@H]1[C@H]([C@H]([C@@H](O1)N1C=NC=2C(N)=NC=NC12)O)OP(=O)(O)O)(=O)O)(=O)O)(C)C)O)=O)=O",
+          "uniprot_id": "Q9NPJ3",
+          "ec_number": "3.1.2.20",
+          "reference": "Cao, J.,Xu, H.,Zhao, H.,Gong, W.,Dunaway-Mariano, D., The mechanisms of human hotdog-fold thioesterase 2 (hTHEM2) substrate recognition and catalysis illuminated by a structure and function based analysis, Biochemistry, 2009, 1293-1304, 48, PMID: 19170545"
+        },
+        {
+          "entry_id": "SKiD_kcat_3006",
+          "sheet": "kcat_dataset",
+          "substrate": "3,5-dihydroxyphenylacetyl-CoA",
+          "substrate_smiles": "OC=1C=C(C=C(C1)O)CC(=O)SCCNC(CCNC([C@@H](C(COP(OP(OC[C@@H]1[C@H]([C@H]([C@@H](O1)N1C=NC=2C(N)=NC=NC12)O)OP(=O)(O)O)(=O)O)(=O)O)(C)C)O)=O)=O",
+          "uniprot_id": "Q9NPJ3",
+          "ec_number": "3.1.2.20",
+          "reference": "Cao, J.,Xu, H.,Zhao, H.,Gong, W.,Dunaway-Mariano, D., The mechanisms of human hotdog-fold thioesterase 2 (hTHEM2) substrate recognition and catalysis illuminated by a structure and function based analysis, Biochemistry, 2009, 1293-1304, 48, PMID: 19170545"
+        }
+      ]
+    },
+    {
+      "pmid": "20124700",
+      "count": 77,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_172",
+          "sheet": "kcat_dataset",
+          "substrate": "5beta-pregnane-3,20-dione",
+          "substrate_smiles": "CC([C@H]1CC[C@H]2[C@@H]3CC[C@@H]4CC(CC[C@]4(C)[C@H]3CC[C@]12C)=O)=O",
+          "uniprot_id": "Q91WR5",
+          "ec_number": "1.1.1.209",
+          "reference": "Dhagat, U.,Endo, S.,Mamiya, H.,Hara, A.,El-Kabbani, O., Studies on a Tyr residue critical for the binding of coenzyme and substrate in mouse 3(17)alpha-hydroxysteroid dehydrogenase (AKR1C21): structure of the Y224D mutant enzyme. Acta Crystallogr. Sect, D, 2010, 198-204, 66, PMID: 20124700"
+        },
+        {
+          "entry_id": "SKiD_kcat_173",
+          "sheet": "kcat_dataset",
+          "substrate": "lithocholic acid",
+          "substrate_smiles": "CC(CCC(=O)O)C1CCC2C1(CCC3C2CCC4C3(CCC(C4)O)C)C",
+          "uniprot_id": "Q91WR5",
+          "ec_number": "1.1.1.209",
+          "reference": "Dhagat, U.,Endo, S.,Mamiya, H.,Hara, A.,El-Kabbani, O., Studies on a Tyr residue critical for the binding of coenzyme and substrate in mouse 3(17)alpha-hydroxysteroid dehydrogenase (AKR1C21): structure of the Y224D mutant enzyme. Acta Crystallogr. Sect, D, 2010, 198-204, 66, PMID: 20124700"
+        },
+        {
+          "entry_id": "SKiD_kcat_174",
+          "sheet": "kcat_dataset",
+          "substrate": "5alpha-androstan-17beta-ol-3-one",
+          "substrate_smiles": "CC12CCC(=O)CC1CCC3C2CCC4(C3CCC4O)C",
+          "uniprot_id": "Q91WR5",
+          "ec_number": "1.1.1.209",
+          "reference": "Dhagat, U.,Endo, S.,Mamiya, H.,Hara, A.,El-Kabbani, O., Studies on a Tyr residue critical for the binding of coenzyme and substrate in mouse 3(17)alpha-hydroxysteroid dehydrogenase (AKR1C21): structure of the Y224D mutant enzyme. Acta Crystallogr. Sect, D, 2010, 198-204, 66, PMID: 20124700"
+        },
+        {
+          "entry_id": "SKiD_kcat_175",
+          "sheet": "kcat_dataset",
+          "substrate": "5alpha-androstan-3beta,17beta-diol",
+          "substrate_smiles": "C[C@@]12[C@H](CC[C@H]1[C@@H]1CC[C@H]3C[C@H](CC[C@]3(C)[C@H]1CC2)O)O",
+          "uniprot_id": "Q91WR5",
+          "ec_number": "1.1.1.209",
+          "reference": "Dhagat, U.,Endo, S.,Mamiya, H.,Hara, A.,El-Kabbani, O., Studies on a Tyr residue critical for the binding of coenzyme and substrate in mouse 3(17)alpha-hydroxysteroid dehydrogenase (AKR1C21): structure of the Y224D mutant enzyme. Acta Crystallogr. Sect, D, 2010, 198-204, 66, PMID: 20124700"
+        },
+        {
+          "entry_id": "SKiD_kcat_178",
+          "sheet": "kcat_dataset",
+          "substrate": "5beta-pregnane-3alpha,20alpha-diol",
+          "substrate_smiles": "CC(C1CCC2C1(CCC3C2CCC4C3(CCC(C4)O)C)C)O",
+          "uniprot_id": "Q91WR5",
+          "ec_number": "1.1.1.209",
+          "reference": "Dhagat, U.,Endo, S.,Mamiya, H.,Hara, A.,El-Kabbani, O., Studies on a Tyr residue critical for the binding of coenzyme and substrate in mouse 3(17)alpha-hydroxysteroid dehydrogenase (AKR1C21): structure of the Y224D mutant enzyme. Acta Crystallogr. Sect, D, 2010, 198-204, 66, PMID: 20124700"
+        }
+      ]
+    },
+    {
+      "pmid": "18707125",
+      "count": 77,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_2957",
+          "sheet": "kcat_dataset",
+          "substrate": "4-nitrophenyl butyrate",
+          "substrate_smiles": "C(CCC)(=O)OC1=CC=C(C=C1)[N+](=O)[O-]",
+          "uniprot_id": "P40363",
+          "ec_number": "3.1.2.12",
+          "reference": "Legler, P.M.,Kumaran, D.,Swaminathan, S.,Studier, F.W.,Millard, C.B., Structural characterization and reversal of the natural organophosphate resistance of a D-type esterase, Saccharomyces cerevisiae S-formylglutathione hydrolase, Biochemistry, 2008, 9592-9601, 47, PMID: 18707125"
+        },
+        {
+          "entry_id": "SKiD_kcat_2958",
+          "sheet": "kcat_dataset",
+          "substrate": "4-nitrophenyl acetate",
+          "substrate_smiles": "C(C)(=O)OC1=CC=C(C=C1)[N+](=O)[O-]",
+          "uniprot_id": "P40363",
+          "ec_number": "3.1.2.12",
+          "reference": "Legler, P.M.,Kumaran, D.,Swaminathan, S.,Studier, F.W.,Millard, C.B., Structural characterization and reversal of the natural organophosphate resistance of a D-type esterase, Saccharomyces cerevisiae S-formylglutathione hydrolase, Biochemistry, 2008, 9592-9601, 47, PMID: 18707125"
+        },
+        {
+          "entry_id": "SKiD_kcat_6998",
+          "sheet": "kcat_dataset",
+          "substrate": "4-nitrophenyl acetate",
+          "substrate_smiles": "C(C)(=O)OC1=CC=C(C=C1)[N+](=O)[O-]",
+          "uniprot_id": "P40363",
+          "ec_number": "3.1.2.12",
+          "reference": "Legler, P.M.,Kumaran, D.,Swaminathan, S.,Studier, F.W.,Millard, C.B., Structural characterization and reversal of the natural organophosphate resistance of a D-type esterase, Saccharomyces cerevisiae S-formylglutathione hydrolase, Biochemistry, 2008, 9592-9601, 47, PMID: 18707125"
+        },
+        {
+          "entry_id": "SKiD_kcat_6999",
+          "sheet": "kcat_dataset",
+          "substrate": "4-nitrophenyl acetate",
+          "substrate_smiles": "C(C)(=O)OC1=CC=C(C=C1)[N+](=O)[O-]",
+          "uniprot_id": "P40363",
+          "ec_number": "3.1.2.12",
+          "reference": "Legler, P.M.,Kumaran, D.,Swaminathan, S.,Studier, F.W.,Millard, C.B., Structural characterization and reversal of the natural organophosphate resistance of a D-type esterase, Saccharomyces cerevisiae S-formylglutathione hydrolase, Biochemistry, 2008, 9592-9601, 47, PMID: 18707125"
+        },
+        {
+          "entry_id": "SKiD_kcat_7000",
+          "sheet": "kcat_dataset",
+          "substrate": "4-nitrophenyl butyrate",
+          "substrate_smiles": "C(CCC)(=O)OC1=CC=C(C=C1)[N+](=O)[O-]",
+          "uniprot_id": "P40363",
+          "ec_number": "3.1.2.12",
+          "reference": "Legler, P.M.,Kumaran, D.,Swaminathan, S.,Studier, F.W.,Millard, C.B., Structural characterization and reversal of the natural organophosphate resistance of a D-type esterase, Saccharomyces cerevisiae S-formylglutathione hydrolase, Biochemistry, 2008, 9592-9601, 47, PMID: 18707125"
+        }
+      ]
+    },
+    {
+      "pmid": "25547834",
+      "count": 73,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_2950",
+          "sheet": "kcat_dataset",
+          "substrate": "N-decanoyl-L-homoserine lactone",
+          "substrate_smiles": "CCCCCCCCCC(=O)NC1CCOC1=O",
+          "uniprot_id": "P0CJ63",
+          "ec_number": "3.1.1.81",
+          "reference": "Kyeong, H.,Kim, J.,Kim, H., Design of N-acyl homoserine lactonase with high substrate specificity by a rational approach. Appl. Microbiol, Biotechnol., 2015, 4735-4742, 99, PMID: 25547834"
+        },
+        {
+          "entry_id": "SKiD_kcat_2952",
+          "sheet": "kcat_dataset",
+          "substrate": "N-butyryl-L-homoserine lactone",
+          "substrate_smiles": "CCCC(=O)NC1CCOC1=O",
+          "uniprot_id": "P0CJ63",
+          "ec_number": "3.1.1.81",
+          "reference": "Kyeong, H.,Kim, J.,Kim, H., Design of N-acyl homoserine lactonase with high substrate specificity by a rational approach. Appl. Microbiol, Biotechnol., 2015, 4735-4742, 99, PMID: 25547834"
+        },
+        {
+          "entry_id": "SKiD_kcat_6957",
+          "sheet": "kcat_dataset",
+          "substrate": "N-butyryl-L-homoserine lactone",
+          "substrate_smiles": "CCCC(=O)NC1CCOC1=O",
+          "uniprot_id": "P0CJ63",
+          "ec_number": "3.1.1.81",
+          "reference": "Kyeong, H.,Kim, J.,Kim, H., Design of N-acyl homoserine lactonase with high substrate specificity by a rational approach. Appl. Microbiol, Biotechnol., 2015, 4735-4742, 99, PMID: 25547834"
+        },
+        {
+          "entry_id": "SKiD_kcat_6958",
+          "sheet": "kcat_dataset",
+          "substrate": "N-decanoyl-L-homoserine lactone",
+          "substrate_smiles": "CCCCCCCCCC(=O)NC1CCOC1=O",
+          "uniprot_id": "P0CJ63",
+          "ec_number": "3.1.1.81",
+          "reference": "Kyeong, H.,Kim, J.,Kim, H., Design of N-acyl homoserine lactonase with high substrate specificity by a rational approach. Appl. Microbiol, Biotechnol., 2015, 4735-4742, 99, PMID: 25547834"
+        },
+        {
+          "entry_id": "SKiD_kcat_6959",
+          "sheet": "kcat_dataset",
+          "substrate": "N-butyryl-L-homoserine lactone",
+          "substrate_smiles": "CCCC(=O)NC1CCOC1=O",
+          "uniprot_id": "P0CJ63",
+          "ec_number": "3.1.1.81",
+          "reference": "Kyeong, H.,Kim, J.,Kim, H., Design of N-acyl homoserine lactonase with high substrate specificity by a rational approach. Appl. Microbiol, Biotechnol., 2015, 4735-4742, 99, PMID: 25547834"
+        }
+      ]
+    },
+    {
+      "pmid": "19464995",
+      "count": 68,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_195",
+          "sheet": "kcat_dataset",
+          "substrate": "trans,trans-farnesol",
+          "substrate_smiles": "CC(=CCCC(=CCCC(=CCO)C)C)C",
+          "uniprot_id": "O60218",
+          "ec_number": "1.1.1.21",
+          "reference": "Endo, S.,Matsunaga, T.,Mamiya, H.,Ohta, C.,Soda, M.,Kitade, Y.,Tajima, K.,Zhao, H.T.,El-Kabbani, O.,Hara, A., Kinetic studies of AKR1B10, human aldose reductase-like protein: endogenous substrates and inhibition by steroids. Arch. Biochem, Biophys., 2009, 1-9, 487, PMID: 19464995"
+        },
+        {
+          "entry_id": "SKiD_kcat_196",
+          "sheet": "kcat_dataset",
+          "substrate": "1-Tetradecanol",
+          "substrate_smiles": "C(CCCCCCCCCCCCC)O",
+          "uniprot_id": "O60218",
+          "ec_number": "1.1.1.21",
+          "reference": "Endo, S.,Matsunaga, T.,Mamiya, H.,Ohta, C.,Soda, M.,Kitade, Y.,Tajima, K.,Zhao, H.T.,El-Kabbani, O.,Hara, A., Kinetic studies of AKR1B10, human aldose reductase-like protein: endogenous substrates and inhibition by steroids. Arch. Biochem, Biophys., 2009, 1-9, 487, PMID: 19464995"
+        },
+        {
+          "entry_id": "SKiD_kcat_197",
+          "sheet": "kcat_dataset",
+          "substrate": "1-butanal",
+          "substrate_smiles": "C(CCC)=O",
+          "uniprot_id": "O60218",
+          "ec_number": "1.1.1.21",
+          "reference": "Endo, S.,Matsunaga, T.,Mamiya, H.,Ohta, C.,Soda, M.,Kitade, Y.,Tajima, K.,Zhao, H.T.,El-Kabbani, O.,Hara, A., Kinetic studies of AKR1B10, human aldose reductase-like protein: endogenous substrates and inhibition by steroids. Arch. Biochem, Biophys., 2009, 1-9, 487, PMID: 19464995"
+        },
+        {
+          "entry_id": "SKiD_kcat_198",
+          "sheet": "kcat_dataset",
+          "substrate": "1-heptanal",
+          "substrate_smiles": "C(CCCCCC)=O",
+          "uniprot_id": "O60218",
+          "ec_number": "1.1.1.21",
+          "reference": "Endo, S.,Matsunaga, T.,Mamiya, H.,Ohta, C.,Soda, M.,Kitade, Y.,Tajima, K.,Zhao, H.T.,El-Kabbani, O.,Hara, A., Kinetic studies of AKR1B10, human aldose reductase-like protein: endogenous substrates and inhibition by steroids. Arch. Biochem, Biophys., 2009, 1-9, 487, PMID: 19464995"
+        },
+        {
+          "entry_id": "SKiD_kcat_199",
+          "sheet": "kcat_dataset",
+          "substrate": "benzaldehyde",
+          "substrate_smiles": "C(C1=CC=CC=C1)=O",
+          "uniprot_id": "O60218",
+          "ec_number": "1.1.1.21",
+          "reference": "Endo, S.,Matsunaga, T.,Mamiya, H.,Ohta, C.,Soda, M.,Kitade, Y.,Tajima, K.,Zhao, H.T.,El-Kabbani, O.,Hara, A., Kinetic studies of AKR1B10, human aldose reductase-like protein: endogenous substrates and inhibition by steroids. Arch. Biochem, Biophys., 2009, 1-9, 487, PMID: 19464995"
+        }
+      ]
+    },
+    {
+      "pmid": "15930043",
+      "count": 67,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_4052",
+          "sheet": "kcat_dataset",
+          "substrate": "2-keto-4-methylhexanoic acid",
+          "substrate_smiles": "O=C(C(=O)O)CC(CC)C",
+          "uniprot_id": "P06672",
+          "ec_number": "4.1.1.1",
+          "reference": "Siegert, P.,McLeish, M.J.,Baumann, M.,Iding, H.,Kneen, M.M.,Kenyon, G.L.,Pohl, M., Exchanging the substrate specificities of pyruvate decarboxylase from Zymomonas mobilis and benzoylformate decarboxylase from Pseudomonas putida. Protein Eng. Des, Sel., 2005, 345-357, 18, PMID: 15930043"
+        },
+        {
+          "entry_id": "SKiD_kcat_4054",
+          "sheet": "kcat_dataset",
+          "substrate": "2-ketohexanoic acid",
+          "substrate_smiles": "O=C(C(=O)O)CCCC",
+          "uniprot_id": "P06672",
+          "ec_number": "4.1.1.1",
+          "reference": "Siegert, P.,McLeish, M.J.,Baumann, M.,Iding, H.,Kneen, M.M.,Kenyon, G.L.,Pohl, M., Exchanging the substrate specificities of pyruvate decarboxylase from Zymomonas mobilis and benzoylformate decarboxylase from Pseudomonas putida. Protein Eng. Des, Sel., 2005, 345-357, 18, PMID: 15930043"
+        },
+        {
+          "entry_id": "SKiD_kcat_4055",
+          "sheet": "kcat_dataset",
+          "substrate": "2-ketopentanoic acid",
+          "substrate_smiles": "O=C(C(=O)O)CCC",
+          "uniprot_id": "P06672",
+          "ec_number": "4.1.1.1",
+          "reference": "Siegert, P.,McLeish, M.J.,Baumann, M.,Iding, H.,Kneen, M.M.,Kenyon, G.L.,Pohl, M., Exchanging the substrate specificities of pyruvate decarboxylase from Zymomonas mobilis and benzoylformate decarboxylase from Pseudomonas putida. Protein Eng. Des, Sel., 2005, 345-357, 18, PMID: 15930043"
+        },
+        {
+          "entry_id": "SKiD_kcat_4056",
+          "sheet": "kcat_dataset",
+          "substrate": "2-ketobutanoic acid",
+          "substrate_smiles": "O=C(C(=O)O)CC",
+          "uniprot_id": "P06672",
+          "ec_number": "4.1.1.1",
+          "reference": "Siegert, P.,McLeish, M.J.,Baumann, M.,Iding, H.,Kneen, M.M.,Kenyon, G.L.,Pohl, M., Exchanging the substrate specificities of pyruvate decarboxylase from Zymomonas mobilis and benzoylformate decarboxylase from Pseudomonas putida. Protein Eng. Des, Sel., 2005, 345-357, 18, PMID: 15930043"
+        },
+        {
+          "entry_id": "SKiD_kcat_4058",
+          "sheet": "kcat_dataset",
+          "substrate": "pyruvate",
+          "substrate_smiles": "C(C(=O)C)(=O)[O-]",
+          "uniprot_id": "P06672",
+          "ec_number": "4.1.1.1",
+          "reference": "Siegert, P.,McLeish, M.J.,Baumann, M.,Iding, H.,Kneen, M.M.,Kenyon, G.L.,Pohl, M., Exchanging the substrate specificities of pyruvate decarboxylase from Zymomonas mobilis and benzoylformate decarboxylase from Pseudomonas putida. Protein Eng. Des, Sel., 2005, 345-357, 18, PMID: 15930043"
+        }
+      ]
+    },
+    {
+      "pmid": "21288903",
+      "count": 66,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_1865",
+          "sheet": "kcat_dataset",
+          "substrate": "D-lactate",
+          "substrate_smiles": "C([C@H](O)C)(=O)[O-]",
+          "uniprot_id": "Q9RFR0",
+          "ec_number": "2.4.1.269",
+          "reference": "Nielsen, M.M.,Suits, M.D.,Yang, M.,Barry, C.S.,Martinez-Fleites, C.,Tailford, L.E.,Flint, J.E.,Dumon, C.,Davis, B.G.,Gilbert, H.J.,Davies, G.J., Substrate and metal ion promiscuity in mannosylglycerate synthase. J. Biol, Chem., 2011, 15155-15164, 286, PMID: 21288903"
+        },
+        {
+          "entry_id": "SKiD_kcat_1866",
+          "sheet": "kcat_dataset",
+          "substrate": "D-glycerate",
+          "substrate_smiles": "C(C(C(=O)[O-])O)O",
+          "uniprot_id": "Q9RFR0",
+          "ec_number": "2.4.1.269",
+          "reference": "Nielsen, M.M.,Suits, M.D.,Yang, M.,Barry, C.S.,Martinez-Fleites, C.,Tailford, L.E.,Flint, J.E.,Dumon, C.,Davis, B.G.,Gilbert, H.J.,Davies, G.J., Substrate and metal ion promiscuity in mannosylglycerate synthase. J. Biol, Chem., 2011, 15155-15164, 286, PMID: 21288903"
+        },
+        {
+          "entry_id": "SKiD_kcat_1867",
+          "sheet": "kcat_dataset",
+          "substrate": "GDP-mannose",
+          "substrate_smiles": "C1=NC2=C(N1C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OC4C(C(C(C(O4)CO)O)O)O)O)O)N=C(NC2=O)N",
+          "uniprot_id": "Q9RFR0",
+          "ec_number": "2.4.1.269",
+          "reference": "Nielsen, M.M.,Suits, M.D.,Yang, M.,Barry, C.S.,Martinez-Fleites, C.,Tailford, L.E.,Flint, J.E.,Dumon, C.,Davis, B.G.,Gilbert, H.J.,Davies, G.J., Substrate and metal ion promiscuity in mannosylglycerate synthase. J. Biol, Chem., 2011, 15155-15164, 286, PMID: 21288903"
+        },
+        {
+          "entry_id": "SKiD_kcat_6277",
+          "sheet": "kcat_dataset",
+          "substrate": "D-glycerate",
+          "substrate_smiles": "C(C(C(=O)[O-])O)O",
+          "uniprot_id": "Q9RFR0",
+          "ec_number": "2.4.1.269",
+          "reference": "Nielsen, M.M.,Suits, M.D.,Yang, M.,Barry, C.S.,Martinez-Fleites, C.,Tailford, L.E.,Flint, J.E.,Dumon, C.,Davis, B.G.,Gilbert, H.J.,Davies, G.J., Substrate and metal ion promiscuity in mannosylglycerate synthase. J. Biol, Chem., 2011, 15155-15164, 286, PMID: 21288903"
+        },
+        {
+          "entry_id": "SKiD_kcat_6278",
+          "sheet": "kcat_dataset",
+          "substrate": "GDP-mannose",
+          "substrate_smiles": "C1=NC2=C(N1C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OC4C(C(C(C(O4)CO)O)O)O)O)O)N=C(NC2=O)N",
+          "uniprot_id": "Q9RFR0",
+          "ec_number": "2.4.1.269",
+          "reference": "Nielsen, M.M.,Suits, M.D.,Yang, M.,Barry, C.S.,Martinez-Fleites, C.,Tailford, L.E.,Flint, J.E.,Dumon, C.,Davis, B.G.,Gilbert, H.J.,Davies, G.J., Substrate and metal ion promiscuity in mannosylglycerate synthase. J. Biol, Chem., 2011, 15155-15164, 286, PMID: 21288903"
+        }
+      ]
+    },
+    {
+      "pmid": "28209966",
+      "count": 66,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_3828",
+          "sheet": "kcat_dataset",
+          "substrate": "N-alpha-benzoyl-L-arginine ethyl ester",
+          "substrate_smiles": "CCOC(=O)C(CCCN=C(N)N)NC(=O)C1=CC=CC=C1",
+          "uniprot_id": "Q9UM07",
+          "ec_number": "3.5.3.15",
+          "reference": "Lee, C.,Lin, C.,Liu, Y.,Liu, G.,Liu, J.,Hung, H., Molecular interplay between the dimer interface and the substrate-binding site of human peptidylarginine deiminase 4. Sci, Rep., 2017, 42662, 7, PMID: 28209966"
+        },
+        {
+          "entry_id": "SKiD_kcat_7403",
+          "sheet": "kcat_dataset",
+          "substrate": "N-alpha-benzoyl-L-arginine ethyl ester",
+          "substrate_smiles": "CCOC(=O)C(CCCN=C(N)N)NC(=O)C1=CC=CC=C1",
+          "uniprot_id": "Q9UM07",
+          "ec_number": "3.5.3.15",
+          "reference": "Lee, C.,Lin, C.,Liu, Y.,Liu, G.,Liu, J.,Hung, H., Molecular interplay between the dimer interface and the substrate-binding site of human peptidylarginine deiminase 4. Sci, Rep., 2017, 42662, 7, PMID: 28209966"
+        },
+        {
+          "entry_id": "SKiD_kcat_7404",
+          "sheet": "kcat_dataset",
+          "substrate": "N-alpha-benzoyl-L-arginine ethyl ester",
+          "substrate_smiles": "CCOC(=O)C(CCCN=C(N)N)NC(=O)C1=CC=CC=C1",
+          "uniprot_id": "Q9UM07",
+          "ec_number": "3.5.3.15",
+          "reference": "Lee, C.,Lin, C.,Liu, Y.,Liu, G.,Liu, J.,Hung, H., Molecular interplay between the dimer interface and the substrate-binding site of human peptidylarginine deiminase 4. Sci, Rep., 2017, 42662, 7, PMID: 28209966"
+        },
+        {
+          "entry_id": "SKiD_kcat_7405",
+          "sheet": "kcat_dataset",
+          "substrate": "N-alpha-benzoyl-L-arginine ethyl ester",
+          "substrate_smiles": "CCOC(=O)C(CCCN=C(N)N)NC(=O)C1=CC=CC=C1",
+          "uniprot_id": "Q9UM07",
+          "ec_number": "3.5.3.15",
+          "reference": "Lee, C.,Lin, C.,Liu, Y.,Liu, G.,Liu, J.,Hung, H., Molecular interplay between the dimer interface and the substrate-binding site of human peptidylarginine deiminase 4. Sci, Rep., 2017, 42662, 7, PMID: 28209966"
+        },
+        {
+          "entry_id": "SKiD_kcat_7406",
+          "sheet": "kcat_dataset",
+          "substrate": "N-alpha-benzoyl-L-arginine ethyl ester",
+          "substrate_smiles": "CCOC(=O)C(CCCN=C(N)N)NC(=O)C1=CC=CC=C1",
+          "uniprot_id": "Q9UM07",
+          "ec_number": "3.5.3.15",
+          "reference": "Lee, C.,Lin, C.,Liu, Y.,Liu, G.,Liu, J.,Hung, H., Molecular interplay between the dimer interface and the substrate-binding site of human peptidylarginine deiminase 4. Sci, Rep., 2017, 42662, 7, PMID: 28209966"
+        }
+      ]
+    },
+    {
+      "pmid": "21455924",
+      "count": 65,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_6336",
+          "sheet": "kcat_dataset",
+          "substrate": "5-phospho-alpha-D-ribose 1-diphosphate",
+          "substrate_smiles": "P(O)(=O)(OP(=O)(O)O)O[C@@H]1[C@H](O)[C@H](O)[C@H](O1)COP(=O)(O)O",
+          "uniprot_id": "P50384",
+          "ec_number": "2.4.2.18",
+          "reference": "Schwab, T.,Sterner, R., Stabilization of a metabolic enzyme by library selection in Thermus thermophilus, Chembiochem, 2011, 1581-1588, 12, PMID: 21455924"
+        },
+        {
+          "entry_id": "SKiD_kcat_6337",
+          "sheet": "kcat_dataset",
+          "substrate": "anthranilate",
+          "substrate_smiles": "C(C=1C(N)=CC=CC1)(=O)[O-]",
+          "uniprot_id": "P50384",
+          "ec_number": "2.4.2.18",
+          "reference": "Schwab, T.,Sterner, R., Stabilization of a metabolic enzyme by library selection in Thermus thermophilus, Chembiochem, 2011, 1581-1588, 12, PMID: 21455924"
+        },
+        {
+          "entry_id": "SKiD_kcat_6338",
+          "sheet": "kcat_dataset",
+          "substrate": "5-phospho-alpha-D-ribose 1-diphosphate",
+          "substrate_smiles": "P(O)(=O)(OP(=O)(O)O)O[C@@H]1[C@H](O)[C@H](O)[C@H](O1)COP(=O)(O)O",
+          "uniprot_id": "P50384",
+          "ec_number": "2.4.2.18",
+          "reference": "Schwab, T.,Sterner, R., Stabilization of a metabolic enzyme by library selection in Thermus thermophilus, Chembiochem, 2011, 1581-1588, 12, PMID: 21455924"
+        },
+        {
+          "entry_id": "SKiD_kcat_6339",
+          "sheet": "kcat_dataset",
+          "substrate": "anthranilate",
+          "substrate_smiles": "C(C=1C(N)=CC=CC1)(=O)[O-]",
+          "uniprot_id": "P50384",
+          "ec_number": "2.4.2.18",
+          "reference": "Schwab, T.,Sterner, R., Stabilization of a metabolic enzyme by library selection in Thermus thermophilus, Chembiochem, 2011, 1581-1588, 12, PMID: 21455924"
+        },
+        {
+          "entry_id": "SKiD_kcat_6342",
+          "sheet": "kcat_dataset",
+          "substrate": "5-phospho-alpha-D-ribose 1-diphosphate",
+          "substrate_smiles": "P(O)(=O)(OP(=O)(O)O)O[C@@H]1[C@H](O)[C@H](O)[C@H](O1)COP(=O)(O)O",
+          "uniprot_id": "P50384",
+          "ec_number": "2.4.2.18",
+          "reference": "Schwab, T.,Sterner, R., Stabilization of a metabolic enzyme by library selection in Thermus thermophilus, Chembiochem, 2011, 1581-1588, 12, PMID: 21455924"
+        }
+      ]
+    },
+    {
+      "pmid": "29928580",
+      "count": 64,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_4229",
+          "sheet": "kcat_dataset",
+          "substrate": "L-allo-threonine",
+          "substrate_smiles": "N[C@@H]([C@@H](O)C)C(=O)O",
+          "uniprot_id": "O07051",
+          "ec_number": "4.1.2.49",
+          "reference": "Fesko, K.,Suplatov, D.,Svedas, V., Bioinformatic analysis of the fold type I PLP-dependent enzymes reveals determinants of reaction specificity in L-threonine aldolase from Aeromonas jandaei, FEBS open bio, 2018, 1013-1028, 8, PMID: 29928580"
+        },
+        {
+          "entry_id": "SKiD_kcat_4230",
+          "sheet": "kcat_dataset",
+          "substrate": "L-beta-Phenylserine",
+          "substrate_smiles": "C1=CC=C(C=C1)C(C(C(=O)O)N)O",
+          "uniprot_id": "O07051",
+          "ec_number": "4.1.2.49",
+          "reference": "Fesko, K.,Suplatov, D.,Svedas, V., Bioinformatic analysis of the fold type I PLP-dependent enzymes reveals determinants of reaction specificity in L-threonine aldolase from Aeromonas jandaei, FEBS open bio, 2018, 1013-1028, 8, PMID: 29928580"
+        },
+        {
+          "entry_id": "SKiD_kcat_7738",
+          "sheet": "kcat_dataset",
+          "substrate": "L-allo-threonine",
+          "substrate_smiles": "N[C@@H]([C@@H](O)C)C(=O)O",
+          "uniprot_id": "O07051",
+          "ec_number": "4.1.2.49",
+          "reference": "Fesko, K.,Suplatov, D.,Svedas, V., Bioinformatic analysis of the fold type I PLP-dependent enzymes reveals determinants of reaction specificity in L-threonine aldolase from Aeromonas jandaei, FEBS open bio, 2018, 1013-1028, 8, PMID: 29928580"
+        },
+        {
+          "entry_id": "SKiD_kcat_7739",
+          "sheet": "kcat_dataset",
+          "substrate": "L-beta-Phenylserine",
+          "substrate_smiles": "C1=CC=C(C=C1)C(C(C(=O)O)N)O",
+          "uniprot_id": "O07051",
+          "ec_number": "4.1.2.49",
+          "reference": "Fesko, K.,Suplatov, D.,Svedas, V., Bioinformatic analysis of the fold type I PLP-dependent enzymes reveals determinants of reaction specificity in L-threonine aldolase from Aeromonas jandaei, FEBS open bio, 2018, 1013-1028, 8, PMID: 29928580"
+        },
+        {
+          "entry_id": "SKiD_kcat_7740",
+          "sheet": "kcat_dataset",
+          "substrate": "L-beta-Phenylserine",
+          "substrate_smiles": "C1=CC=C(C=C1)C(C(C(=O)O)N)O",
+          "uniprot_id": "O07051",
+          "ec_number": "4.1.2.49",
+          "reference": "Fesko, K.,Suplatov, D.,Svedas, V., Bioinformatic analysis of the fold type I PLP-dependent enzymes reveals determinants of reaction specificity in L-threonine aldolase from Aeromonas jandaei, FEBS open bio, 2018, 1013-1028, 8, PMID: 29928580"
+        }
+      ]
+    },
+    {
+      "pmid": "23545530",
+      "count": 63,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_1418",
+          "sheet": "kcat_dataset",
+          "substrate": "NADPH",
+          "substrate_smiles": "C1C=CN(C=C1C(=O)N)C2C(C(C(O2)COP(=O)(O)OP(=O)(O)OCC3C(C(C(O3)N4C=NC5=C(N=CN=C54)N)OP(=O)(O)O)O)O)O",
+          "uniprot_id": "P16184",
+          "ec_number": "1.5.1.3",
+          "reference": "Cody, V.,Pace, J.,Queener, S.,Adair, O.,Gangjee, A., Kinetic and structural analysis for potent antifolate inhibition of Pneumocystis jirovecii, Pneumocystis carinii, and human dihydrofolate reductases and their active-site variants. Antimicrob, Agents Chemother., 2013, 2669-2677, 57, PMID: 23545530"
+        },
+        {
+          "entry_id": "SKiD_kcat_1419",
+          "sheet": "kcat_dataset",
+          "substrate": "7,8-dihydrofolate",
+          "substrate_smiles": "C(CC[C@@H](C(=O)O)NC(=O)C1=CC=C(NCC=2CNC=3N=C(N)NC(=O)C3N2)C=C1)(=O)[O-]",
+          "uniprot_id": "P16184",
+          "ec_number": "1.5.1.3",
+          "reference": "Cody, V.,Pace, J.,Queener, S.,Adair, O.,Gangjee, A., Kinetic and structural analysis for potent antifolate inhibition of Pneumocystis jirovecii, Pneumocystis carinii, and human dihydrofolate reductases and their active-site variants. Antimicrob, Agents Chemother., 2013, 2669-2677, 57, PMID: 23545530"
+        },
+        {
+          "entry_id": "SKiD_kcat_1423",
+          "sheet": "kcat_dataset",
+          "substrate": "NADPH",
+          "substrate_smiles": "C1C=CN(C=C1C(=O)N)C2C(C(C(O2)COP(=O)(O)OP(=O)(O)OCC3C(C(C(O3)N4C=NC5=C(N=CN=C54)N)OP(=O)(O)O)O)O)O",
+          "uniprot_id": "P00374",
+          "ec_number": "1.5.1.3",
+          "reference": "Cody, V.,Pace, J.,Queener, S.,Adair, O.,Gangjee, A., Kinetic and structural analysis for potent antifolate inhibition of Pneumocystis jirovecii, Pneumocystis carinii, and human dihydrofolate reductases and their active-site variants. Antimicrob, Agents Chemother., 2013, 2669-2677, 57, PMID: 23545530"
+        },
+        {
+          "entry_id": "SKiD_kcat_1424",
+          "sheet": "kcat_dataset",
+          "substrate": "7,8-dihydrofolate",
+          "substrate_smiles": "C(CC[C@@H](C(=O)O)NC(=O)C1=CC=C(NCC=2CNC=3N=C(N)NC(=O)C3N2)C=C1)(=O)[O-]",
+          "uniprot_id": "P00374",
+          "ec_number": "1.5.1.3",
+          "reference": "Cody, V.,Pace, J.,Queener, S.,Adair, O.,Gangjee, A., Kinetic and structural analysis for potent antifolate inhibition of Pneumocystis jirovecii, Pneumocystis carinii, and human dihydrofolate reductases and their active-site variants. Antimicrob, Agents Chemother., 2013, 2669-2677, 57, PMID: 23545530"
+        },
+        {
+          "entry_id": "SKiD_kcat_1425",
+          "sheet": "kcat_dataset",
+          "substrate": "NADPH",
+          "substrate_smiles": "C1C=CN(C=C1C(=O)N)C2C(C(C(O2)COP(=O)(O)OP(=O)(O)OCC3C(C(C(O3)N4C=NC5=C(N=CN=C54)N)OP(=O)(O)O)O)O)O",
+          "uniprot_id": "P00374",
+          "ec_number": "1.5.1.3",
+          "reference": "Cody, V.,Pace, J.,Queener, S.,Adair, O.,Gangjee, A., Kinetic and structural analysis for potent antifolate inhibition of Pneumocystis jirovecii, Pneumocystis carinii, and human dihydrofolate reductases and their active-site variants. Antimicrob, Agents Chemother., 2013, 2669-2677, 57, PMID: 23545530"
+        }
+      ]
+    },
+    {
+      "pmid": "32027716",
+      "count": 63,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_1672",
+          "sheet": "kcat_dataset",
+          "substrate": "Carbamoyl phosphate",
+          "substrate_smiles": "P(=O)(OC(N)=O)([O-])[O-]",
+          "uniprot_id": "P04391",
+          "ec_number": "2.1.3.3",
+          "reference": "Ngu, L.,Winters, J.N.,Nguyen, K.,Ramos, K.E.,DeLateur, N.A.,Makowski, L.,Whitford, P.C.,Ondrechen, M.J.,Beuning, P.J., Probing remote residues important for catalysis in Escherichia coli ornithine transcarbamoylase, PLoS ONE, 2020, e0228487, 15, PMID: 32027716"
+        },
+        {
+          "entry_id": "SKiD_kcat_1673",
+          "sheet": "kcat_dataset",
+          "substrate": "L-ornithine",
+          "substrate_smiles": "N[C@@H](CCCN)C(=O)O",
+          "uniprot_id": "P04391",
+          "ec_number": "2.1.3.3",
+          "reference": "Ngu, L.,Winters, J.N.,Nguyen, K.,Ramos, K.E.,DeLateur, N.A.,Makowski, L.,Whitford, P.C.,Ondrechen, M.J.,Beuning, P.J., Probing remote residues important for catalysis in Escherichia coli ornithine transcarbamoylase, PLoS ONE, 2020, e0228487, 15, PMID: 32027716"
+        },
+        {
+          "entry_id": "SKiD_kcat_9209",
+          "sheet": "kcat_dataset",
+          "substrate": "L-ornithine",
+          "substrate_smiles": "N[C@@H](CCCN)C(=O)O",
+          "uniprot_id": "P04391",
+          "ec_number": "2.1.3.3",
+          "reference": "Ngu, L.,Winters, J.N.,Nguyen, K.,Ramos, K.E.,DeLateur, N.A.,Makowski, L.,Whitford, P.C.,Ondrechen, M.J.,Beuning, P.J., Probing remote residues important for catalysis in Escherichia coli ornithine transcarbamoylase, PLoS ONE, 2020, e0228487, 15, PMID: 32027716"
+        },
+        {
+          "entry_id": "SKiD_kcat_9210",
+          "sheet": "kcat_dataset",
+          "substrate": "L-ornithine",
+          "substrate_smiles": "N[C@@H](CCCN)C(=O)O",
+          "uniprot_id": "P04391",
+          "ec_number": "2.1.3.3",
+          "reference": "Ngu, L.,Winters, J.N.,Nguyen, K.,Ramos, K.E.,DeLateur, N.A.,Makowski, L.,Whitford, P.C.,Ondrechen, M.J.,Beuning, P.J., Probing remote residues important for catalysis in Escherichia coli ornithine transcarbamoylase, PLoS ONE, 2020, e0228487, 15, PMID: 32027716"
+        },
+        {
+          "entry_id": "SKiD_kcat_9211",
+          "sheet": "kcat_dataset",
+          "substrate": "L-ornithine",
+          "substrate_smiles": "N[C@@H](CCCN)C(=O)O",
+          "uniprot_id": "P04391",
+          "ec_number": "2.1.3.3",
+          "reference": "Ngu, L.,Winters, J.N.,Nguyen, K.,Ramos, K.E.,DeLateur, N.A.,Makowski, L.,Whitford, P.C.,Ondrechen, M.J.,Beuning, P.J., Probing remote residues important for catalysis in Escherichia coli ornithine transcarbamoylase, PLoS ONE, 2020, e0228487, 15, PMID: 32027716"
+        }
+      ]
+    },
+    {
+      "pmid": "20525731",
+      "count": 63,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_1930",
+          "sheet": "kcat_dataset",
+          "substrate": "2',3'-dideoxyinosine",
+          "substrate_smiles": "[C@@H]1(CC[C@@H](CO)O1)N1C=NC=2C(O)=NC=NC12",
+          "uniprot_id": "P00491",
+          "ec_number": "2.4.2.1",
+          "reference": "Nannemann, D.,Kaufmann, K.,Meiler, J.,Bachmann, B., Design and directed evolution of a dideoxy purine nucleoside phosphorylase. Protein Eng. Des, Sel., 2010, 607-616, 23, PMID: 20525731"
+        },
+        {
+          "entry_id": "SKiD_kcat_1954",
+          "sheet": "kcat_dataset",
+          "substrate": "Inosine",
+          "substrate_smiles": "[C@@H]1([C@H](O)[C@H](O)[C@@H](CO)O1)N1C=NC=2C(O)=NC=NC12",
+          "uniprot_id": "P00491",
+          "ec_number": "2.4.2.1",
+          "reference": "Nannemann, D.,Kaufmann, K.,Meiler, J.,Bachmann, B., Design and directed evolution of a dideoxy purine nucleoside phosphorylase. Protein Eng. Des, Sel., 2010, 607-616, 23, PMID: 20525731"
+        },
+        {
+          "entry_id": "SKiD_kcat_1955",
+          "sheet": "kcat_dataset",
+          "substrate": "Inosine",
+          "substrate_smiles": "[C@@H]1([C@H](O)[C@H](O)[C@@H](CO)O1)N1C=NC=2C(O)=NC=NC12",
+          "uniprot_id": "Q6CSZ6",
+          "ec_number": "2.4.2.1",
+          "reference": "Nannemann, D.,Kaufmann, K.,Meiler, J.,Bachmann, B., Design and directed evolution of a dideoxy purine nucleoside phosphorylase. Protein Eng. Des, Sel., 2010, 607-616, 23, PMID: 20525731"
+        },
+        {
+          "entry_id": "SKiD_kcat_6298",
+          "sheet": "kcat_dataset",
+          "substrate": "2',3'-dideoxyinosine",
+          "substrate_smiles": "[C@@H]1(CC[C@@H](CO)O1)N1C=NC=2C(O)=NC=NC12",
+          "uniprot_id": "P00491",
+          "ec_number": "2.4.2.1",
+          "reference": "Nannemann, D.,Kaufmann, K.,Meiler, J.,Bachmann, B., Design and directed evolution of a dideoxy purine nucleoside phosphorylase. Protein Eng. Des, Sel., 2010, 607-616, 23, PMID: 20525731"
+        },
+        {
+          "entry_id": "SKiD_kcat_6299",
+          "sheet": "kcat_dataset",
+          "substrate": "Inosine",
+          "substrate_smiles": "[C@@H]1([C@H](O)[C@H](O)[C@@H](CO)O1)N1C=NC=2C(O)=NC=NC12",
+          "uniprot_id": "P00491",
+          "ec_number": "2.4.2.1",
+          "reference": "Nannemann, D.,Kaufmann, K.,Meiler, J.,Bachmann, B., Design and directed evolution of a dideoxy purine nucleoside phosphorylase. Protein Eng. Des, Sel., 2010, 607-616, 23, PMID: 20525731"
+        }
+      ]
+    },
+    {
+      "pmid": "18247525",
+      "count": 63,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_2969",
+          "sheet": "kcat_dataset",
+          "substrate": "malonyl-CoA",
+          "substrate_smiles": "C(CC(=O)O)(=O)SCCNC(CCNC([C@@H](C(COP(OP(OC[C@@H]1[C@H]([C@H]([C@@H](O1)N1C=NC=2C(N)=NC=NC12)O)OP(=O)(O)O)(=O)O)(=O)O)(C)C)O)=O)=O",
+          "uniprot_id": "P44886",
+          "ec_number": "3.1.2.20",
+          "reference": "Zhuang, Z.,Song, F.,Zhao, H.,Li, L.,Cao, J.,Eisenstein, E.,Herzberg, O.,Dunaway-Mariano, D., Divergence of function in the hot dog fold enzyme superfamily: the bacterial thioesterase YciA, Biochemistry, 2008, 2789-2796, 47, PMID: 18247525"
+        },
+        {
+          "entry_id": "SKiD_kcat_2970",
+          "sheet": "kcat_dataset",
+          "substrate": "methylmalonyl-CoA",
+          "substrate_smiles": "CC(C(=O)SCCNC(CCNC([C@@H](C(COP(OP(OC[C@@H]1[C@H]([C@H]([C@@H](O1)N1C=NC=2C(N)=NC=NC12)O)OP(=O)(O)O)(=O)O)(=O)O)(C)C)O)=O)=O)C(=O)O",
+          "uniprot_id": "P44886",
+          "ec_number": "3.1.2.20",
+          "reference": "Zhuang, Z.,Song, F.,Zhao, H.,Li, L.,Cao, J.,Eisenstein, E.,Herzberg, O.,Dunaway-Mariano, D., Divergence of function in the hot dog fold enzyme superfamily: the bacterial thioesterase YciA, Biochemistry, 2008, 2789-2796, 47, PMID: 18247525"
+        },
+        {
+          "entry_id": "SKiD_kcat_2971",
+          "sheet": "kcat_dataset",
+          "substrate": "hexanoyl-CoA",
+          "substrate_smiles": "C(CCCCC)(=O)SCCNC(CCNC([C@@H](C(COP(OP(OC[C@@H]1[C@H]([C@H]([C@@H](O1)N1C=NC=2C(N)=NC=NC12)O)OP(=O)(O)O)(=O)O)(=O)O)(C)C)O)=O)=O",
+          "uniprot_id": "P44886",
+          "ec_number": "3.1.2.20",
+          "reference": "Zhuang, Z.,Song, F.,Zhao, H.,Li, L.,Cao, J.,Eisenstein, E.,Herzberg, O.,Dunaway-Mariano, D., Divergence of function in the hot dog fold enzyme superfamily: the bacterial thioesterase YciA, Biochemistry, 2008, 2789-2796, 47, PMID: 18247525"
+        },
+        {
+          "entry_id": "SKiD_kcat_2972",
+          "sheet": "kcat_dataset",
+          "substrate": "n-butyrylpantethiene phosphate",
+          "substrate_smiles": "C(NC(CCNC(=O)[C@@H](C(COP(O)(=O)O)(C)C)O)=O)CSC(=O)CCC",
+          "uniprot_id": "P44886",
+          "ec_number": "3.1.2.20",
+          "reference": "Zhuang, Z.,Song, F.,Zhao, H.,Li, L.,Cao, J.,Eisenstein, E.,Herzberg, O.,Dunaway-Mariano, D., Divergence of function in the hot dog fold enzyme superfamily: the bacterial thioesterase YciA, Biochemistry, 2008, 2789-2796, 47, PMID: 18247525"
+        },
+        {
+          "entry_id": "SKiD_kcat_2973",
+          "sheet": "kcat_dataset",
+          "substrate": "palmitoleoyl-CoA",
+          "substrate_smiles": "C(CCCCCCC\\C=C/CCCCCC)(=O)SCCNC(CCNC([C@@H](C(COP(OP(OC[C@@H]1[C@H]([C@H]([C@@H](O1)N1C=NC=2C(N)=NC=NC12)O)OP(=O)(O)O)(=O)O)(=O)O)(C)C)O)=O)=O",
+          "uniprot_id": "P44886",
+          "ec_number": "3.1.2.20",
+          "reference": "Zhuang, Z.,Song, F.,Zhao, H.,Li, L.,Cao, J.,Eisenstein, E.,Herzberg, O.,Dunaway-Mariano, D., Divergence of function in the hot dog fold enzyme superfamily: the bacterial thioesterase YciA, Biochemistry, 2008, 2789-2796, 47, PMID: 18247525"
+        }
+      ]
+    },
+    {
+      "pmid": "15113562",
+      "count": 62,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_568",
+          "sheet": "kcat_dataset",
+          "substrate": "cellobiose",
+          "substrate_smiles": "C(C1C(C(C(C(O1)OC2C(OC(C(C2O)O)O)CO)O)O)O)O",
+          "uniprot_id": "P13650",
+          "ec_number": "1.1.5.2",
+          "reference": "Igarashi, S.,Hirokawa, T.,Sode, K., Engineering PQQ glucose dehydrogenase with improved substrate specificity. Site-directed mutagenesis studies on the active center of PQQ glucose dehydrogenase. Biomol, Eng., 2004, 81-89, 21, PMID: 15113562"
+        },
+        {
+          "entry_id": "SKiD_kcat_569",
+          "sheet": "kcat_dataset",
+          "substrate": "D-galactose",
+          "substrate_smiles": "O=C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)CO",
+          "uniprot_id": "P13650",
+          "ec_number": "1.1.5.2",
+          "reference": "Igarashi, S.,Hirokawa, T.,Sode, K., Engineering PQQ glucose dehydrogenase with improved substrate specificity. Site-directed mutagenesis studies on the active center of PQQ glucose dehydrogenase. Biomol, Eng., 2004, 81-89, 21, PMID: 15113562"
+        },
+        {
+          "entry_id": "SKiD_kcat_570",
+          "sheet": "kcat_dataset",
+          "substrate": "D-glucose",
+          "substrate_smiles": "O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO",
+          "uniprot_id": "P13650",
+          "ec_number": "1.1.5.2",
+          "reference": "Igarashi, S.,Hirokawa, T.,Sode, K., Engineering PQQ glucose dehydrogenase with improved substrate specificity. Site-directed mutagenesis studies on the active center of PQQ glucose dehydrogenase. Biomol, Eng., 2004, 81-89, 21, PMID: 15113562"
+        },
+        {
+          "entry_id": "SKiD_kcat_571",
+          "sheet": "kcat_dataset",
+          "substrate": "allose",
+          "substrate_smiles": "O=C[C@H](O)[C@H](O)[C@H](O)[C@H](O)CO",
+          "uniprot_id": "P13650",
+          "ec_number": "1.1.5.2",
+          "reference": "Igarashi, S.,Hirokawa, T.,Sode, K., Engineering PQQ glucose dehydrogenase with improved substrate specificity. Site-directed mutagenesis studies on the active center of PQQ glucose dehydrogenase. Biomol, Eng., 2004, 81-89, 21, PMID: 15113562"
+        },
+        {
+          "entry_id": "SKiD_kcat_572",
+          "sheet": "kcat_dataset",
+          "substrate": "3-O-methyl-D-glucose",
+          "substrate_smiles": "CO[C@H]([C@H](C=O)O)[C@H](O)[C@H](O)CO",
+          "uniprot_id": "P13650",
+          "ec_number": "1.1.5.2",
+          "reference": "Igarashi, S.,Hirokawa, T.,Sode, K., Engineering PQQ glucose dehydrogenase with improved substrate specificity. Site-directed mutagenesis studies on the active center of PQQ glucose dehydrogenase. Biomol, Eng., 2004, 81-89, 21, PMID: 15113562"
+        }
+      ]
+    },
+    {
+      "pmid": "19133276",
+      "count": 62,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_4289",
+          "sheet": "kcat_dataset",
+          "substrate": "(2R,3S)-methylisocitrate",
+          "substrate_smiles": "CC(C(CC(=O)[O-])C(=O)[O-])(C(=O)[O-])O",
+          "uniprot_id": "Q2L887",
+          "ec_number": "4.1.3.32",
+          "reference": "Narayanan, B.,Niu, W.,Joosten, H.J.,Li, Z.,Kuipers, R.K.,Schaap, P.J.,Dunaway-Mariano, D.,Herzberg, O., Structure and function of 2,3-dimethylmalate lyase, a PEP mutase/isocitrate lyase superfamily member. J. Mol, Biol., 2009, 486-503, 386, PMID: 19133276"
+        },
+        {
+          "entry_id": "SKiD_kcat_4290",
+          "sheet": "kcat_dataset",
+          "substrate": "oxaloacetate",
+          "substrate_smiles": "C(=O)(C(=O)O)CC(=O)[O-]",
+          "uniprot_id": "Q2L887",
+          "ec_number": "4.1.3.32",
+          "reference": "Narayanan, B.,Niu, W.,Joosten, H.J.,Li, Z.,Kuipers, R.K.,Schaap, P.J.,Dunaway-Mariano, D.,Herzberg, O., Structure and function of 2,3-dimethylmalate lyase, a PEP mutase/isocitrate lyase superfamily member. J. Mol, Biol., 2009, 486-503, 386, PMID: 19133276"
+        },
+        {
+          "entry_id": "SKiD_kcat_4291",
+          "sheet": "kcat_dataset",
+          "substrate": "oxaloacetate",
+          "substrate_smiles": "C(=O)(C(=O)O)CC(=O)[O-]",
+          "uniprot_id": "Q2L887",
+          "ec_number": "4.1.3.32",
+          "reference": "Narayanan, B.,Niu, W.,Joosten, H.J.,Li, Z.,Kuipers, R.K.,Schaap, P.J.,Dunaway-Mariano, D.,Herzberg, O., Structure and function of 2,3-dimethylmalate lyase, a PEP mutase/isocitrate lyase superfamily member. J. Mol, Biol., 2009, 486-503, 386, PMID: 19133276"
+        },
+        {
+          "entry_id": "SKiD_kcat_4292",
+          "sheet": "kcat_dataset",
+          "substrate": "(2R)-propyl-(3S)-methylmalate",
+          "substrate_smiles": "C(CC)[C@@H]([C@](C(=O)[O-])(O)C)C(=O)[O-]",
+          "uniprot_id": "Q2L887",
+          "ec_number": "4.1.3.32",
+          "reference": "Narayanan, B.,Niu, W.,Joosten, H.J.,Li, Z.,Kuipers, R.K.,Schaap, P.J.,Dunaway-Mariano, D.,Herzberg, O., Structure and function of 2,3-dimethylmalate lyase, a PEP mutase/isocitrate lyase superfamily member. J. Mol, Biol., 2009, 486-503, 386, PMID: 19133276"
+        },
+        {
+          "entry_id": "SKiD_kcat_4293",
+          "sheet": "kcat_dataset",
+          "substrate": "(2R)-ethyl-(3S)-methylmalate",
+          "substrate_smiles": "C(C)[C@@H]([C@](C(=O)[O-])(O)C)C(=O)[O-]",
+          "uniprot_id": "Q2L887",
+          "ec_number": "4.1.3.32",
+          "reference": "Narayanan, B.,Niu, W.,Joosten, H.J.,Li, Z.,Kuipers, R.K.,Schaap, P.J.,Dunaway-Mariano, D.,Herzberg, O., Structure and function of 2,3-dimethylmalate lyase, a PEP mutase/isocitrate lyase superfamily member. J. Mol, Biol., 2009, 486-503, 386, PMID: 19133276"
+        }
+      ]
+    },
+    {
+      "pmid": "21831042",
+      "count": 61,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_2346",
+          "sheet": "kcat_dataset",
+          "substrate": "D-glucose",
+          "substrate_smiles": "O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO",
+          "uniprot_id": "P35557",
+          "ec_number": "2.7.1.1",
+          "reference": "Zelent, B.,Odili, S.,Buettger, C.,Zelent, D.K.,Chen, P.,Fenner, D.,Bass, J.,Stanley, C.,Laberge, M.,Vanderkooi, J.M.,Sarabu, R.,Grimsby, J.,Matschinsky, F.M., Mutational analysis of allosteric activation and inhibition of glucokinase. Biochem, J., 2011, 203-215, 440, PMID: 21831042"
+        },
+        {
+          "entry_id": "SKiD_kcat_6572",
+          "sheet": "kcat_dataset",
+          "substrate": "D-glucose",
+          "substrate_smiles": "O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO",
+          "uniprot_id": "P35557",
+          "ec_number": "2.7.1.1",
+          "reference": "Zelent, B.,Odili, S.,Buettger, C.,Zelent, D.K.,Chen, P.,Fenner, D.,Bass, J.,Stanley, C.,Laberge, M.,Vanderkooi, J.M.,Sarabu, R.,Grimsby, J.,Matschinsky, F.M., Mutational analysis of allosteric activation and inhibition of glucokinase. Biochem, J., 2011, 203-215, 440, PMID: 21831042"
+        },
+        {
+          "entry_id": "SKiD_kcat_6575",
+          "sheet": "kcat_dataset",
+          "substrate": "D-glucose",
+          "substrate_smiles": "O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO",
+          "uniprot_id": "P35557",
+          "ec_number": "2.7.1.1",
+          "reference": "Zelent, B.,Odili, S.,Buettger, C.,Zelent, D.K.,Chen, P.,Fenner, D.,Bass, J.,Stanley, C.,Laberge, M.,Vanderkooi, J.M.,Sarabu, R.,Grimsby, J.,Matschinsky, F.M., Mutational analysis of allosteric activation and inhibition of glucokinase. Biochem, J., 2011, 203-215, 440, PMID: 21831042"
+        },
+        {
+          "entry_id": "SKiD_kcat_6576",
+          "sheet": "kcat_dataset",
+          "substrate": "D-glucose",
+          "substrate_smiles": "O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO",
+          "uniprot_id": "P35557",
+          "ec_number": "2.7.1.1",
+          "reference": "Zelent, B.,Odili, S.,Buettger, C.,Zelent, D.K.,Chen, P.,Fenner, D.,Bass, J.,Stanley, C.,Laberge, M.,Vanderkooi, J.M.,Sarabu, R.,Grimsby, J.,Matschinsky, F.M., Mutational analysis of allosteric activation and inhibition of glucokinase. Biochem, J., 2011, 203-215, 440, PMID: 21831042"
+        },
+        {
+          "entry_id": "SKiD_kcat_6579",
+          "sheet": "kcat_dataset",
+          "substrate": "D-glucose",
+          "substrate_smiles": "O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO",
+          "uniprot_id": "P35557",
+          "ec_number": "2.7.1.1",
+          "reference": "Zelent, B.,Odili, S.,Buettger, C.,Zelent, D.K.,Chen, P.,Fenner, D.,Bass, J.,Stanley, C.,Laberge, M.,Vanderkooi, J.M.,Sarabu, R.,Grimsby, J.,Matschinsky, F.M., Mutational analysis of allosteric activation and inhibition of glucokinase. Biochem, J., 2011, 203-215, 440, PMID: 21831042"
+        }
+      ]
+    },
+    {
+      "pmid": "18201105",
+      "count": 60,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_655",
+          "sheet": "kcat_dataset",
+          "substrate": "Reactive Black 5",
+          "substrate_smiles": "C1=CC(=CC=C1N=NC2=C(C3=C(C(=C(C=C3C=C2S(=O)(=O)[O-])S(=O)(=O)[O-])N=NC4=CC=C(C=C4)S(=O)(=O)CCOS(=O)(=O)[O-])N)O)S(=O)(=O)CCOS(=O)(=O)[O-].[Na+].[Na+].[Na+].[Na+]",
+          "uniprot_id": "O94753",
+          "ec_number": "1.11.1.16",
+          "reference": "Ruiz-Duenas, F.J.,Morales, M.,Mate, M.J.,Romero, A.,Martinez, M.J.,Smith, A.T.,Martinez, A.T., Site-directed mutagenesis of the catalytic tryptophan environment in Pleurotus eryngii versatile peroxidase, Biochemistry, 2008, 1685-1695, 47, PMID: 18201105"
+        },
+        {
+          "entry_id": "SKiD_kcat_5403",
+          "sheet": "kcat_dataset",
+          "substrate": "2,2'-azino-bis(3-ethylbenzothiazoline-6-sulfonic acid)",
+          "substrate_smiles": "N(N=C1SC2=C(N1CC)C=CC(=C2)S(=O)(=O)O)=C2SC1=C(N2CC)C=CC(=C1)S(=O)(=O)O",
+          "uniprot_id": "O94753",
+          "ec_number": "1.11.1.16",
+          "reference": "Ruiz-Duenas, F.J.,Morales, M.,Mate, M.J.,Romero, A.,Martinez, M.J.,Smith, A.T.,Martinez, A.T., Site-directed mutagenesis of the catalytic tryptophan environment in Pleurotus eryngii versatile peroxidase, Biochemistry, 2008, 1685-1695, 47, PMID: 18201105"
+        },
+        {
+          "entry_id": "SKiD_kcat_5404",
+          "sheet": "kcat_dataset",
+          "substrate": "Reactive Black 5",
+          "substrate_smiles": "C1=CC(=CC=C1N=NC2=C(C3=C(C(=C(C=C3C=C2S(=O)(=O)[O-])S(=O)(=O)[O-])N=NC4=CC=C(C=C4)S(=O)(=O)CCOS(=O)(=O)[O-])N)O)S(=O)(=O)CCOS(=O)(=O)[O-].[Na+].[Na+].[Na+].[Na+]",
+          "uniprot_id": "O94753",
+          "ec_number": "1.11.1.16",
+          "reference": "Ruiz-Duenas, F.J.,Morales, M.,Mate, M.J.,Romero, A.,Martinez, M.J.,Smith, A.T.,Martinez, A.T., Site-directed mutagenesis of the catalytic tryptophan environment in Pleurotus eryngii versatile peroxidase, Biochemistry, 2008, 1685-1695, 47, PMID: 18201105"
+        },
+        {
+          "entry_id": "SKiD_kcat_5405",
+          "sheet": "kcat_dataset",
+          "substrate": "Reactive Black 5",
+          "substrate_smiles": "C1=CC(=CC=C1N=NC2=C(C3=C(C(=C(C=C3C=C2S(=O)(=O)[O-])S(=O)(=O)[O-])N=NC4=CC=C(C=C4)S(=O)(=O)CCOS(=O)(=O)[O-])N)O)S(=O)(=O)CCOS(=O)(=O)[O-].[Na+].[Na+].[Na+].[Na+]",
+          "uniprot_id": "O94753",
+          "ec_number": "1.11.1.16",
+          "reference": "Ruiz-Duenas, F.J.,Morales, M.,Mate, M.J.,Romero, A.,Martinez, M.J.,Smith, A.T.,Martinez, A.T., Site-directed mutagenesis of the catalytic tryptophan environment in Pleurotus eryngii versatile peroxidase, Biochemistry, 2008, 1685-1695, 47, PMID: 18201105"
+        },
+        {
+          "entry_id": "SKiD_kcat_5407",
+          "sheet": "kcat_dataset",
+          "substrate": "2,2'-azino-bis(3-ethylbenzothiazoline-6-sulfonic acid)",
+          "substrate_smiles": "N(N=C1SC2=C(N1CC)C=CC(=C2)S(=O)(=O)O)=C2SC1=C(N2CC)C=CC(=C1)S(=O)(=O)O",
+          "uniprot_id": "O94753",
+          "ec_number": "1.11.1.16",
+          "reference": "Ruiz-Duenas, F.J.,Morales, M.,Mate, M.J.,Romero, A.,Martinez, M.J.,Smith, A.T.,Martinez, A.T., Site-directed mutagenesis of the catalytic tryptophan environment in Pleurotus eryngii versatile peroxidase, Biochemistry, 2008, 1685-1695, 47, PMID: 18201105"
+        }
+      ]
+    },
+    {
+      "pmid": "15220336",
+      "count": 57,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_756",
+          "sheet": "kcat_dataset",
+          "substrate": "4-Aminosalicylate",
+          "substrate_smiles": "NC=1C=C(C(C(=O)[O-])=CC1)O",
+          "uniprot_id": "Q67FT0",
+          "ec_number": "1.13.11.4",
+          "reference": "Hintner, J.P.,Reemtsma, T.,Stolz, A., Biochemical and molecular characterization of a ring fission dioxygenase with the ability to oxidize (substituted) salicylate(s) from Pseudaminobacter salicylatoxidans. J. Biol, Chem., 2004, 37250-37260, 279, PMID: 15220336"
+        },
+        {
+          "entry_id": "SKiD_kcat_757",
+          "sheet": "kcat_dataset",
+          "substrate": "5-chlorosalicylate",
+          "substrate_smiles": "ClC1=CC=C(C(C(=O)[O-])=C1)O",
+          "uniprot_id": "Q67FT0",
+          "ec_number": "1.13.11.4",
+          "reference": "Hintner, J.P.,Reemtsma, T.,Stolz, A., Biochemical and molecular characterization of a ring fission dioxygenase with the ability to oxidize (substituted) salicylate(s) from Pseudaminobacter salicylatoxidans. J. Biol, Chem., 2004, 37250-37260, 279, PMID: 15220336"
+        },
+        {
+          "entry_id": "SKiD_kcat_757",
+          "sheet": "kcat_dataset",
+          "substrate": "5-chlorosalicylate",
+          "substrate_smiles": "ClC1=CC=C(C(C(=O)[O-])=C1)O",
+          "uniprot_id": "Q67FT0",
+          "ec_number": "1.13.11.4",
+          "reference": "Hintner, J.P.,Reemtsma, T.,Stolz, A., Biochemical and molecular characterization of a ring fission dioxygenase with the ability to oxidize (substituted) salicylate(s) from Pseudaminobacter salicylatoxidans. J. Biol, Chem., 2004, 37250-37260, 279, PMID: 15220336"
+        },
+        {
+          "entry_id": "SKiD_kcat_758",
+          "sheet": "kcat_dataset",
+          "substrate": "3-hydroxysalicylate",
+          "substrate_smiles": "OC1=C(C(C(=O)[O-])=CC=C1)O",
+          "uniprot_id": "Q67FT0",
+          "ec_number": "1.13.11.4",
+          "reference": "Hintner, J.P.,Reemtsma, T.,Stolz, A., Biochemical and molecular characterization of a ring fission dioxygenase with the ability to oxidize (substituted) salicylate(s) from Pseudaminobacter salicylatoxidans. J. Biol, Chem., 2004, 37250-37260, 279, PMID: 15220336"
+        },
+        {
+          "entry_id": "SKiD_kcat_758",
+          "sheet": "kcat_dataset",
+          "substrate": "3-hydroxysalicylate",
+          "substrate_smiles": "OC1=C(C(C(=O)[O-])=CC=C1)O",
+          "uniprot_id": "Q67FT0",
+          "ec_number": "1.13.11.4",
+          "reference": "Hintner, J.P.,Reemtsma, T.,Stolz, A., Biochemical and molecular characterization of a ring fission dioxygenase with the ability to oxidize (substituted) salicylate(s) from Pseudaminobacter salicylatoxidans. J. Biol, Chem., 2004, 37250-37260, 279, PMID: 15220336"
+        }
+      ]
+    }
+  ],
+  "top_dois": [],
+  "top_unresolved_citations": [
+    {
+      "citation_key": "{160: Avellaneda Matteo, D.,Grunseth, A.J.,Gonzalez, E.R.,Anselmo, S.L.,Kennedy, M.A.,Moman, P.,Scott, D.A.,Hoang, A.,Sohl, C.D., Molecular mechanisms of isocitrate dehydrogenase 1",
+      "count": 85,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_382",
+          "sheet": "kcat_dataset",
+          "substrate": "2-oxoglutarate",
+          "substrate_smiles": "O=C(C(=O)[O-])CCC(=O)[O-]",
+          "uniprot_id": "O75874",
+          "ec_number": "1.1.1.42",
+          "reference": "{160: Avellaneda Matteo, D.,Grunseth, A.J.,Gonzalez, E.R.,Anselmo, S.L.,Kennedy, M.A.,Moman, P.,Scott, D.A.,Hoang, A.,Sohl, C.D., Molecular mechanisms of isocitrate dehydrogenase 1 (IDH1) mutations identified in tumors: The role of size and hydrophobicity at residue 132 on catalytic efficiency. J. Biol, Chem., 2017, 7971-7983, 292, 28330869}"
+        },
+        {
+          "entry_id": "SKiD_kcat_391",
+          "sheet": "kcat_dataset",
+          "substrate": "isocitrate",
+          "substrate_smiles": "C(C(O)C(C(=O)[O-])CC(=O)[O-])(=O)[O-]",
+          "uniprot_id": "O75874",
+          "ec_number": "1.1.1.42",
+          "reference": "{160: Avellaneda Matteo, D.,Grunseth, A.J.,Gonzalez, E.R.,Anselmo, S.L.,Kennedy, M.A.,Moman, P.,Scott, D.A.,Hoang, A.,Sohl, C.D., Molecular mechanisms of isocitrate dehydrogenase 1 (IDH1) mutations identified in tumors: The role of size and hydrophobicity at residue 132 on catalytic efficiency. J. Biol, Chem., 2017, 7971-7983, 292, 28330869}"
+        },
+        {
+          "entry_id": "SKiD_kcat_393",
+          "sheet": "kcat_dataset",
+          "substrate": "isocitrate",
+          "substrate_smiles": "C(C(O)C(C(=O)[O-])CC(=O)[O-])(=O)[O-]",
+          "uniprot_id": "O75874",
+          "ec_number": "1.1.1.42",
+          "reference": "{160: Avellaneda Matteo, D.,Grunseth, A.J.,Gonzalez, E.R.,Anselmo, S.L.,Kennedy, M.A.,Moman, P.,Scott, D.A.,Hoang, A.,Sohl, C.D., Molecular mechanisms of isocitrate dehydrogenase 1 (IDH1) mutations identified in tumors: The role of size and hydrophobicity at residue 132 on catalytic efficiency. J. Biol, Chem., 2017, 7971-7983, 292, 28330869}"
+        },
+        {
+          "entry_id": "SKiD_kcat_5123",
+          "sheet": "kcat_dataset",
+          "substrate": "isocitrate",
+          "substrate_smiles": "C(C(O)C(C(=O)[O-])CC(=O)[O-])(=O)[O-]",
+          "uniprot_id": "O75874",
+          "ec_number": "1.1.1.42",
+          "reference": "{160: Avellaneda Matteo, D.,Grunseth, A.J.,Gonzalez, E.R.,Anselmo, S.L.,Kennedy, M.A.,Moman, P.,Scott, D.A.,Hoang, A.,Sohl, C.D., Molecular mechanisms of isocitrate dehydrogenase 1 (IDH1) mutations identified in tumors: The role of size and hydrophobicity at residue 132 on catalytic efficiency. J. Biol, Chem., 2017, 7971-7983, 292, 28330869}"
+        },
+        {
+          "entry_id": "SKiD_kcat_5124",
+          "sheet": "kcat_dataset",
+          "substrate": "isocitrate",
+          "substrate_smiles": "C(C(O)C(C(=O)[O-])CC(=O)[O-])(=O)[O-]",
+          "uniprot_id": "O75874",
+          "ec_number": "1.1.1.42",
+          "reference": "{160: Avellaneda Matteo, D.,Grunseth, A.J.,Gonzalez, E.R.,Anselmo, S.L.,Kennedy, M.A.,Moman, P.,Scott, D.A.,Hoang, A.,Sohl, C.D., Molecular mechanisms of isocitrate dehydrogenase 1 (IDH1) mutations identified in tumors: The role of size and hydrophobicity at residue 132 on catalytic efficiency. J. Biol, Chem., 2017, 7971-7983, 292, 28330869}"
+        }
+      ]
+    },
+    {
+      "citation_key": "Wagschal, K.,Chan, V.,Pereira, J.,Zwart, P.,Sankaran, B., Chromohalobacter salixigens uronate dehydrogenase: Directed evolution for improved thermal stability and mutant CsUDH-inc ",
+      "count": 70,
+      "examples": [
+        {
+          "entry_id": "SKiD_kcat_147",
+          "sheet": "kcat_dataset",
+          "substrate": "beta-D-glucuronate",
+          "substrate_smiles": "O[C@H]1[C@H](O)[C@@H](O)[C@H](O)[C@H](O1)C(=O)[O-]",
+          "uniprot_id": "Q1QUN7",
+          "ec_number": "1.1.1.203",
+          "reference": "Wagschal, K.,Chan, V.,Pereira, J.,Zwart, P.,Sankaran, B., Chromohalobacter salixigens uronate dehydrogenase: Directed evolution for improved thermal stability and mutant CsUDH-inc X-ray crystal structure, Process Biochem., 2022, 185-192, 114"
+        },
+        {
+          "entry_id": "SKiD_kcat_148",
+          "sheet": "kcat_dataset",
+          "substrate": "beta-D-galacturonate",
+          "substrate_smiles": "O[C@H]1[C@H](O)[C@@H](O)[C@@H](O)[C@H](O1)C(=O)[O-]",
+          "uniprot_id": "Q1QUN7",
+          "ec_number": "1.1.1.203",
+          "reference": "Wagschal, K.,Chan, V.,Pereira, J.,Zwart, P.,Sankaran, B., Chromohalobacter salixigens uronate dehydrogenase: Directed evolution for improved thermal stability and mutant CsUDH-inc X-ray crystal structure, Process Biochem., 2022, 185-192, 114"
+        },
+        {
+          "entry_id": "SKiD_kcat_4953",
+          "sheet": "kcat_dataset",
+          "substrate": "beta-D-glucuronate",
+          "substrate_smiles": "O[C@H]1[C@H](O)[C@@H](O)[C@H](O)[C@H](O1)C(=O)[O-]",
+          "uniprot_id": "Q1QUN7",
+          "ec_number": "1.1.1.203",
+          "reference": "Wagschal, K.,Chan, V.,Pereira, J.,Zwart, P.,Sankaran, B., Chromohalobacter salixigens uronate dehydrogenase: Directed evolution for improved thermal stability and mutant CsUDH-inc X-ray crystal structure, Process Biochem., 2022, 185-192, 114"
+        },
+        {
+          "entry_id": "SKiD_kcat_4954",
+          "sheet": "kcat_dataset",
+          "substrate": "beta-D-glucuronate",
+          "substrate_smiles": "O[C@H]1[C@H](O)[C@@H](O)[C@H](O)[C@H](O1)C(=O)[O-]",
+          "uniprot_id": "Q1QUN7",
+          "ec_number": "1.1.1.203",
+          "reference": "Wagschal, K.,Chan, V.,Pereira, J.,Zwart, P.,Sankaran, B., Chromohalobacter salixigens uronate dehydrogenase: Directed evolution for improved thermal stability and mutant CsUDH-inc X-ray crystal structure, Process Biochem., 2022, 185-192, 114"
+        },
+        {
+          "entry_id": "SKiD_kcat_4955",
+          "sheet": "kcat_dataset",
+          "substrate": "beta-D-galacturonate",
+          "substrate_smiles": "O[C@H]1[C@H](O)[C@@H](O)[C@@H](O)[C@H](O1)C(=O)[O-]",
+          "uniprot_id": "Q1QUN7",
+          "ec_number": "1.1.1.203",
+          "reference": "Wagschal, K.,Chan, V.,Pereira, J.,Zwart, P.,Sankaran, B., Chromohalobacter salixigens uronate dehydrogenase: Directed evolution for improved thermal stability and mutant CsUDH-inc X-ray crystal structure, Process Biochem., 2022, 185-192, 114"
+        }
+      ]
+    }
+  ],
+  "unresolved_examples": [
+    {
+      "entry_id": "SKiD_kcat_1",
+      "sheet": "kcat_dataset",
+      "reference_raw": "{'297': 'Huang, L.,Sayoga, G.,Hollmann, F.,Kara, S., Horse liver alcohol dehydrogenase-catalyzed oxidative lactamization of amino alcohols, ACS Catal., 2018, 8680-8684, 8'}"
+    },
+    {
+      "entry_id": "SKiD_kcat_147",
+      "sheet": "kcat_dataset",
+      "reference_raw": "{'18': 'Wagschal, K.,Chan, V.,Pereira, J.,Zwart, P.,Sankaran, B., Chromohalobacter salixigens uronate dehydrogenase:  Directed evolution for improved thermal stability and mutant CsUDH-inc X-ray crystal structure, Process Biochem., 2022, 185-192, 114'}"
+    },
+    {
+      "entry_id": "SKiD_kcat_148",
+      "sheet": "kcat_dataset",
+      "reference_raw": "{'18': 'Wagschal, K.,Chan, V.,Pereira, J.,Zwart, P.,Sankaran, B., Chromohalobacter salixigens uronate dehydrogenase:  Directed evolution for improved thermal stability and mutant CsUDH-inc X-ray crystal structure, Process Biochem., 2022, 185-192, 114'}"
+    },
+    {
+      "entry_id": "SKiD_kcat_164",
+      "sheet": "kcat_dataset",
+      "reference_raw": "{'153': 'Rostirolla, D.,Milech De Assuncao, T.,Bizarro, C.,Basso, L.,Santos, D., Biochemical characterization of Mycobacterium tuberculosis IMP dehydrogenase: kinetic mechanism, metal activation and evidence of a cooperative system, RSC Adv., 2014, 26271-26287, 4'}"
+    },
+    {
+      "entry_id": "SKiD_kcat_187",
+      "sheet": "kcat_dataset",
+      "reference_raw": "{197: Paidimuddala, B.,Krishna Aradhyam, G.,Gummadi, S., A halotolerant aldose reductase from Debaryomyces nepalensis: gene isolation, overexpression and biochemical characterization, RSC Adv., 2017, 20384-20393, 7, -----}"
+    },
+    {
+      "entry_id": "SKiD_kcat_188",
+      "sheet": "kcat_dataset",
+      "reference_raw": "{197: Paidimuddala, B.,Krishna Aradhyam, G.,Gummadi, S., A halotolerant aldose reductase from Debaryomyces nepalensis: gene isolation, overexpression and biochemical characterization, RSC Adv., 2017, 20384-20393, 7, -----}"
+    },
+    {
+      "entry_id": "SKiD_kcat_189",
+      "sheet": "kcat_dataset",
+      "reference_raw": "{197: Paidimuddala, B.,Krishna Aradhyam, G.,Gummadi, S., A halotolerant aldose reductase from Debaryomyces nepalensis: gene isolation, overexpression and biochemical characterization, RSC Adv., 2017, 20384-20393, 7, -----}"
+    },
+    {
+      "entry_id": "SKiD_kcat_190",
+      "sheet": "kcat_dataset",
+      "reference_raw": "{197: Paidimuddala, B.,Krishna Aradhyam, G.,Gummadi, S., A halotolerant aldose reductase from Debaryomyces nepalensis: gene isolation, overexpression and biochemical characterization, RSC Adv., 2017, 20384-20393, 7, -----}"
+    },
+    {
+      "entry_id": "SKiD_kcat_191",
+      "sheet": "kcat_dataset",
+      "reference_raw": "{197: Paidimuddala, B.,Krishna Aradhyam, G.,Gummadi, S., A halotolerant aldose reductase from Debaryomyces nepalensis: gene isolation, overexpression and biochemical characterization, RSC Adv., 2017, 20384-20393, 7, -----}"
+    },
+    {
+      "entry_id": "SKiD_kcat_192",
+      "sheet": "kcat_dataset",
+      "reference_raw": "{197: Paidimuddala, B.,Krishna Aradhyam, G.,Gummadi, S., A halotolerant aldose reductase from Debaryomyces nepalensis: gene isolation, overexpression and biochemical characterization, RSC Adv., 2017, 20384-20393, 7, -----}"
+    },
+    {
+      "entry_id": "SKiD_kcat_193",
+      "sheet": "kcat_dataset",
+      "reference_raw": "{197: Paidimuddala, B.,Krishna Aradhyam, G.,Gummadi, S., A halotolerant aldose reductase from Debaryomyces nepalensis: gene isolation, overexpression and biochemical characterization, RSC Adv., 2017, 20384-20393, 7, -----}"
+    },
+    {
+      "entry_id": "SKiD_kcat_194",
+      "sheet": "kcat_dataset",
+      "reference_raw": "{197: Paidimuddala, B.,Krishna Aradhyam, G.,Gummadi, S., A halotolerant aldose reductase from Debaryomyces nepalensis: gene isolation, overexpression and biochemical characterization, RSC Adv., 2017, 20384-20393, 7, -----}"
+    },
+    {
+      "entry_id": "SKiD_kcat_310",
+      "sheet": "kcat_dataset",
+      "reference_raw": "{'55': 'Yeon, Y.,Park, H.,Park, H.,Yoo, Y., Effect of His-tag location on the catalytic activity of 3-hydroxybutyrate dehydrogenase. Biotechnol, Bioprocess Eng., 2014, 798-802, 19'}"
+    },
+    {
+      "entry_id": "SKiD_kcat_311",
+      "sheet": "kcat_dataset",
+      "reference_raw": "{'55': 'Yeon, Y.,Park, H.,Park, H.,Yoo, Y., Effect of His-tag location on the catalytic activity of 3-hydroxybutyrate dehydrogenase. Biotechnol, Bioprocess Eng., 2014, 798-802, 19'}"
+    },
+    {
+      "entry_id": "SKiD_kcat_356",
+      "sheet": "kcat_dataset",
+      "reference_raw": "{3: Fukano, K.,Ozawa, K.,Kokubu, M.,Shimizu, T.,Ito, S.,Sasaki, Y.,Nakamura, A.,Yajima, S., Structural basis of L-glucose oxidation by scyllo-inositol dehydrogenase: implications for a novel enzyme subfamily classification, PLoS ONE, 2018, e0198010, 13, 29799855}"
+    },
+    {
+      "entry_id": "SKiD_kcat_357",
+      "sheet": "kcat_dataset",
+      "reference_raw": "{3: Fukano, K.,Ozawa, K.,Kokubu, M.,Shimizu, T.,Ito, S.,Sasaki, Y.,Nakamura, A.,Yajima, S., Structural basis of L-glucose oxidation by scyllo-inositol dehydrogenase: implications for a novel enzyme subfamily classification, PLoS ONE, 2018, e0198010, 13, 29799855}"
+    },
+    {
+      "entry_id": "SKiD_kcat_358",
+      "sheet": "kcat_dataset",
+      "reference_raw": "{'2': 'Sharma, M.,Abayakoon, P.,Lingford, J.,Epa, R.,John, A.,Jin, Y.,Goddard-Borger, E.,Davies, G.,Williams, S., Dynamic structural changes accompany the production of dihydroxypropanesulfonate by sulfolactaldehyde reductase, ACS Catal., 2020, 2826-2836, 10'}"
+    },
+    {
+      "entry_id": "SKiD_kcat_359",
+      "sheet": "kcat_dataset",
+      "reference_raw": "{'2': 'Sharma, M.,Abayakoon, P.,Lingford, J.,Epa, R.,John, A.,Jin, Y.,Goddard-Borger, E.,Davies, G.,Williams, S., Dynamic structural changes accompany the production of dihydroxypropanesulfonate by sulfolactaldehyde reductase, ACS Catal., 2020, 2826-2836, 10'}"
+    },
+    {
+      "entry_id": "SKiD_kcat_360",
+      "sheet": "kcat_dataset",
+      "reference_raw": "{2: 'Sharma, M.,Abayakoon, P.,Lingford, J.,Epa, R.,John, A.,Jin, Y.,Goddard-Borger, E.,Davies, G.,Williams, S., Dynamic structural changes accompany the production of dihydroxypropanesulfonate by sulfolactaldehyde reductase, ACS Catal., 2020, 2826-2836, 10'}"
+    },
+    {
+      "entry_id": "SKiD_kcat_361",
+      "sheet": "kcat_dataset",
+      "reference_raw": "{2: 'Sharma, M.,Abayakoon, P.,Lingford, J.,Epa, R.,John, A.,Jin, Y.,Goddard-Borger, E.,Davies, G.,Williams, S., Dynamic structural changes accompany the production of dihydroxypropanesulfonate by sulfolactaldehyde reductase, ACS Catal., 2020, 2826-2836, 10'}"
+    }
+  ]
+}

@@ -1,0 +1,2073 @@
+{
+  "source_stats": {
+    "sabio_total_rows": 75543,
+    "sabio_classification": {
+      "complete": 75100,
+      "missing_product": 1,
+      "missing_substrate": 139,
+      "missing_enzyme": 299,
+      "other": 4
+    },
+    "skid_total_rows": 25456,
+    "skid_classification": {
+      "missing_product": 25456
+    }
+  },
+  "output": {
+    "new_rows": 0,
+    "sabio_rows_kept": 0,
+    "skid_rows_kept": 0,
+    "literature_completed_rows": 0,
+    "new_rows_csv": "C:\\Users\\YangLu\\Desktop\\data scraping\\sabio_skid_catalog_aligned_new_rows_2026-03-31.csv",
+    "expanded_catalog_csv": "C:\\Users\\YangLu\\Desktop\\data scraping\\selectivity_moe_trainable_catalog_expanded_sabio_skid_2026-03-31.csv"
+  },
+  "audit_rows": [],
+  "missing_rows": [
+    {
+      "source": "SABIO",
+      "entry_id": "12617",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12618",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12619",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12620",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13013",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12427",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10757",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10262",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "1083",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10288",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11311",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11320",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11326",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11331",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11335",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12172",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12180",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12841",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13167",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12842",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13168",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12840",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11313",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11323",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11328",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11333",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11338",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13465",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12045",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12047",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12048",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12049",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12050",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12060",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12061",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10866",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10673",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10027",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10033",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10036",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10179",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11992",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11996",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12008",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12009",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13083",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13070",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10682",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11368",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13896",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13895",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13898",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12661",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12662",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12663",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12664",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12672",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12681",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12689",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12690",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10778",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10091",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13899",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11621",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11622",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11623",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11624",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10160",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10161",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10162",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10163",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12429",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10721",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11322",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11325",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11337",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11340",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12168",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12173",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12176",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12181",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12388",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12392",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12398",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12303",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10463",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12413",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12414",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13901",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12422",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12423",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13011",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12291",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10927",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11412",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11654",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13926",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12827",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12238",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12245",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10684",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10793",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10805",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12843",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12975",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12978",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12604",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12712",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10396",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13015",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12002",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10791",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11364",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11366",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12516",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12658",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12660",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12550",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12552",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12556",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10188",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12069",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12728",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12723",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12724",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12725",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11025",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11030",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13757",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13758",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11461",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11804",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10987",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12947",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13450",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13691",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13922",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10790",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10190",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10072",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12933",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "1003",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "1140",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "1156",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12156",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12151",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12154",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12155",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13008",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "1038",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12106",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10870",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12699",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13253",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13017",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13211",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10610",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10607",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10640",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10604",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10613",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13471",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13117",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13118",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11638",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "1098",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "1101",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13699",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13380",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13388",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13548",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13553",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13573",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13578",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13025",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12334",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12336",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12339",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12343",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12345",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12347",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13624",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11016",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11017",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11018",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13670",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13672",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13673",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13678",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13680",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13681",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13703",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13705",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13706",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13707",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13708",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13709",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12957",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12958",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12959",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12960",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12961",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12962",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12597",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12876",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10956",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10960",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10962",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10964",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10966",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10968",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10670",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10672",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13410",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10460",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12885",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10491",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10492",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12123",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12129",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12139",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12145",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13403",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10046",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10047",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12230",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11123",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11124",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10233",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13213",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10234",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10465",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10020",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10021",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10006",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10010",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10015",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "1130",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "1133",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13536",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13542",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13539",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11145",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11150",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11155",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11160",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11180",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11185",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11244",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11249",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13274",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13273",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12709",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12918",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11429",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12234",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12235",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12215",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13132",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10709",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10085",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11141",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11146",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11151",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11156",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11176",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11181",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11240",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11245",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11143",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11148",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11153",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11158",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11178",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11183",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11242",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11247",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11144",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11149",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11154",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11159",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11179",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11243",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11248",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10512",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11142",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11147",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11152",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11157",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11177",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11182",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11241",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10871",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10101",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10562",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10564",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10565",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10566",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10567",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10568",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10569",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10571",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10572",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10573",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12747",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11984",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11987",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11989",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11968",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11969",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11970",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11971",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11972",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11973",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11977",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11979",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11980",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11981",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11982",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11983",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13432",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11405",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12804",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12530",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12531",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "1072",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "12813",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13229",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10232",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10494",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13095",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "13099",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11314",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11324",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11329",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11334",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "11339",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10461",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "1000",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SABIO",
+      "entry_id": "10462",
+      "missing_type": "deduped_against_catalog",
+      "reason": "Substrate-product chemistry already exists in the catalog; conservatively excluded because most catalog rows lack sequence."
+    },
+    {
+      "source": "SKiD",
+      "entry_id": "",
+      "missing_type": "product_smiles",
+      "reason": "SKiD main tables provide substrate + UniProt/EC but do not provide product; no large-scale literature completion was accepted in this strict pass."
+    }
+  ]
+}
