@@ -1,0 +1,272 @@
+﻿{
+    "(13E)-(15S)-11alpha,15-Dihydroxy-9-oxoprost-13-enoate":  {
+                                                                  "match_iri":  "http://purl.obolibrary.org/obo/CHEBI_15544",
+                                                                  "support_path":  "https://pubmed.ncbi.nlm.nih.gov/15295081/",
+                                                                  "source":  "api",
+                                                                  "literature_path":  "",
+                                                                  "confidence":  95,
+                                                                  "resolved_smiles":  "CCCCC[C@H](O)/C=C/[C@H]1[C@H](O)CC(=O)[C@@H]1CCCCCCC(=O)O",
+                                                                  "match_label":  "prostaglandin E1"
+                                                              },
+    "(22R,23R)-28-Homocastasterone 22-O-sulfate":  {
+                                                       "match_iri":  "",
+                                                       "support_path":  "",
+                                                       "source":  "not_found",
+                                                       "literature_path":  "",
+                                                       "confidence":  0,
+                                                       "resolved_smiles":  "",
+                                                       "match_label":  ""
+                                                   },
+    "(22R,23R)-28-Homobrassinolide":  {
+                                          "match_iri":  "",
+                                          "support_path":  "",
+                                          "source":  "not_found",
+                                          "literature_path":  "",
+                                          "confidence":  0,
+                                          "resolved_smiles":  "",
+                                          "match_label":  ""
+                                      },
+    "(2S)-Hydroxy-(3,4-dichlorophenyl)acetonitrile":  {
+                                                          "match_iri":  "",
+                                                          "support_path":  "",
+                                                          "source":  "not_found",
+                                                          "literature_path":  "",
+                                                          "confidence":  0,
+                                                          "resolved_smiles":  "",
+                                                          "match_label":  ""
+                                                      },
+    "(2R,3R,4R,5R)-2-(6-aminopurin-9-yl)-5-(arsonoethyl)oxolane-3,4-diol":  {
+                                                                                "match_iri":  "",
+                                                                                "support_path":  "",
+                                                                                "source":  "not_found",
+                                                                                "literature_path":  "",
+                                                                                "confidence":  0,
+                                                                                "resolved_smiles":  "",
+                                                                                "match_label":  ""
+                                                                            },
+    "(2E,4Z)-5-Fluoro-2-hydroxypenta-2,4-dienoic acid":  {
+                                                             "match_iri":  "",
+                                                             "support_path":  "",
+                                                             "source":  "not_found",
+                                                             "literature_path":  "",
+                                                             "confidence":  0,
+                                                             "resolved_smiles":  "",
+                                                             "match_label":  ""
+                                                         },
+    "(24S)-Hydroxycholesterol 3,24-disulfate":  {
+                                                    "match_iri":  "http://purl.obolibrary.org/obo/CHEBI_137389",
+                                                    "support_path":  "https://pubmed.ncbi.nlm.nih.gov/19589875/",
+                                                    "source":  "api",
+                                                    "literature_path":  "",
+                                                    "confidence":  100,
+                                                    "resolved_smiles":  "[H][C@@]12CC=C3C[C@@H](OS(=O)(=O)O)CC[C@]3(C)[C@@]1([H])CC[C@@]1(C)[C@@]2([H])CC[C@]1([H])[C@H](C)CC[C@H](OS(=O)(=O)O)C(C)C",
+                                                    "match_label":  "(24S)-hydroxycholesterol 3,24-disulfate"
+                                                },
+    "(1S,2S)-1,2-Dihydroxynaphthalene-1,2-diol":  {
+                                                      "match_iri":  "",
+                                                      "support_path":  "",
+                                                      "source":  "not_found",
+                                                      "literature_path":  "",
+                                                      "confidence":  0,
+                                                      "resolved_smiles":  "",
+                                                      "match_label":  ""
+                                                  },
+    "(1R,2R)-trans-Cyclohexane-1,2-diol":  {
+                                               "match_iri":  "",
+                                               "support_path":  "",
+                                               "source":  "not_found",
+                                               "literature_path":  "",
+                                               "confidence":  0,
+                                               "resolved_smiles":  "",
+                                               "match_label":  ""
+                                           },
+    "(2S)-Hydroxy-(2,4-dimethylphenyl)acetonitrile":  {
+                                                          "match_iri":  "",
+                                                          "support_path":  "",
+                                                          "source":  "not_found",
+                                                          "literature_path":  "",
+                                                          "confidence":  0,
+                                                          "resolved_smiles":  "",
+                                                          "match_label":  ""
+                                                      },
+    "(2E)-3,7-Dimethylocta-2,6-dienoic acid":  {
+                                                   "match_iri":  "http://purl.obolibrary.org/obo/CHEBI_67264",
+                                                   "support_path":  "https://pubmed.ncbi.nlm.nih.gov/18081247/",
+                                                   "source":  "api",
+                                                   "literature_path":  "",
+                                                   "confidence":  95,
+                                                   "resolved_smiles":  "CC(C)=CCC/C(C)=C/C(=O)O",
+                                                   "match_label":  "geranic acid"
+                                               },
+    "(2S)-2-Hydroxy-2,5-dimethylhexanenitrile":  {
+                                                     "match_iri":  "",
+                                                     "support_path":  "",
+                                                     "source":  "not_found",
+                                                     "literature_path":  "",
+                                                     "confidence":  0,
+                                                     "resolved_smiles":  "",
+                                                     "match_label":  ""
+                                                 },
+    "(24S)-Hydroxycholesterol 3-sulfate":  {
+                                               "match_iri":  "http://purl.obolibrary.org/obo/CHEBI_137388",
+                                               "support_path":  "https://pubmed.ncbi.nlm.nih.gov/19589875/",
+                                               "source":  "api",
+                                               "literature_path":  "",
+                                               "confidence":  100,
+                                               "resolved_smiles":  "[H][C@@]12CC=C3C[C@@H](OS(=O)(=O)O)CC[C@]3(C)[C@@]1([H])CC[C@@]1(C)[C@@]2([H])CC[C@]1([H])[C@H](C)CC[C@H](O)C(C)C",
+                                               "match_label":  "(24S)-hydroxycholesterol 3-sulfate"
+                                           },
+    "(2E,4Z)-5-Bromo-2-hydroxypenta-2,4-dienoic acid":  {
+                                                            "match_iri":  "",
+                                                            "support_path":  "",
+                                                            "source":  "not_found",
+                                                            "literature_path":  "",
+                                                            "confidence":  0,
+                                                            "resolved_smiles":  "",
+                                                            "match_label":  ""
+                                                        },
+    "(24S)-Hydroxycholesterol 24-sulfate":  {
+                                                "match_iri":  "http://purl.obolibrary.org/obo/CHEBI_137385",
+                                                "support_path":  "https://pubmed.ncbi.nlm.nih.gov/19589875/",
+                                                "source":  "api",
+                                                "literature_path":  "",
+                                                "confidence":  100,
+                                                "resolved_smiles":  "[H][C@@]12CC=C3C[C@@H](O)CC[C@]3(C)[C@@]1([H])CC[C@@]1(C)[C@@]2([H])CC[C@]1([H])[C@H](C)CC[C@H](OS(=O)(=O)O)C(C)C",
+                                                "match_label":  "(24S)-hydroxycholesterol 24-sulfate"
+                                            },
+    "(2R)-3-Butene-1,2-diol":  {
+                                   "match_iri":  "",
+                                   "support_path":  "",
+                                   "source":  "not_found",
+                                   "literature_path":  "",
+                                   "confidence":  0,
+                                   "resolved_smiles":  "",
+                                   "match_label":  ""
+                               },
+    "(":  {
+              "match_iri":  "",
+              "support_path":  "",
+              "source":  "not_found",
+              "literature_path":  "",
+              "confidence":  0,
+              "resolved_smiles":  "",
+              "match_label":  ""
+          },
+    "(2S)-Hydroxy-(3,5-dichlorophenyl)acetonitrile":  {
+                                                          "match_iri":  "",
+                                                          "support_path":  "",
+                                                          "source":  "not_found",
+                                                          "literature_path":  "",
+                                                          "confidence":  0,
+                                                          "resolved_smiles":  "",
+                                                          "match_label":  ""
+                                                      },
+    "(-)-Jasmonic acid":  {
+                              "match_iri":  "http://purl.obolibrary.org/obo/CHEBI_18292",
+                              "support_path":  "https://pubmed.ncbi.nlm.nih.gov/17470145/",
+                              "source":  "api",
+                              "literature_path":  "",
+                              "confidence":  95,
+                              "resolved_smiles":  "CC/C=CC[C@H]1C(=O)CC[C@@H]1CC(=O)O",
+                              "match_label":  "jasmonic acid"
+                          },
+    "(22R,23R)-28-Homobrassinolide 22-sulfate":  {
+                                                     "match_iri":  "",
+                                                     "support_path":  "",
+                                                     "source":  "not_found",
+                                                     "literature_path":  "",
+                                                     "confidence":  0,
+                                                     "resolved_smiles":  "",
+                                                     "match_label":  ""
+                                                 },
+    "(2E)-2-Hydroxypenta-2,4-dienoic acid":  {
+                                                 "match_iri":  "http://purl.obolibrary.org/obo/CHEBI_1113",
+                                                 "support_path":  "",
+                                                 "source":  "api",
+                                                 "literature_path":  "",
+                                                 "confidence":  95,
+                                                 "resolved_smiles":  "C=C/C=C(/O)C(=O)O",
+                                                 "match_label":  "cis-2-hydroxypenta-2,4-dienoic acid"
+                                             },
+    "(22R,23R)-28-Homocastasterone":  {
+                                          "match_iri":  "",
+                                          "support_path":  "",
+                                          "source":  "not_found",
+                                          "literature_path":  "",
+                                          "confidence":  0,
+                                          "resolved_smiles":  "",
+                                          "match_label":  ""
+                                      },
+    "(2R,3R,4R,5R)-2-(6-aminopurin-9-yl)-5-(phosphoarsonoethyl)oxolane-3,4-diol":  {
+                                                                                       "match_iri":  "",
+                                                                                       "support_path":  "",
+                                                                                       "source":  "not_found",
+                                                                                       "literature_path":  "",
+                                                                                       "confidence":  0,
+                                                                                       "resolved_smiles":  "",
+                                                                                       "match_label":  ""
+                                                                                   },
+    "(2S)-4-{[(1S)-1-Carboxy-2-(1H-imidazol-4-yl)ethyl]amino}-2-[(1-carboxymethyl)amino]butanoate":  {
+                                                                                                         "match_iri":  "",
+                                                                                                         "support_path":  "",
+                                                                                                         "source":  "not_found",
+                                                                                                         "literature_path":  "",
+                                                                                                         "confidence":  0,
+                                                                                                         "resolved_smiles":  "",
+                                                                                                         "match_label":  ""
+                                                                                                     },
+    "(22S,24R)-22-Hydroxy-5alpha-ergostan-3-one":  {
+                                                       "match_iri":  "http://purl.obolibrary.org/obo/CHEBI_59411",
+                                                       "support_path":  "https://pubmed.ncbi.nlm.nih.gov/17138693/",
+                                                       "source":  "api",
+                                                       "literature_path":  "",
+                                                       "confidence":  95,
+                                                       "resolved_smiles":  "[H][C@@]12CC[C@]3([H])[C@]([H])(CC[C@@]4(C)[C@@]3([H])CC[C@]4([H])[C@H](C)[C@@H](O)C[C@@H](C)C(C)C)[C@@]1(C)CCC(=O)C2",
+                                                       "match_label":  "(5alpha,22S,24R)-22-hydroxyergostan-3-one"
+                                                   },
+    "(2-Aminobenzoyl)acetyl-[acyl-carrier protein]":  {
+                                                          "match_iri":  "",
+                                                          "support_path":  "",
+                                                          "source":  "not_found",
+                                                          "literature_path":  "",
+                                                          "confidence":  0,
+                                                          "resolved_smiles":  "",
+                                                          "match_label":  ""
+                                                      },
+    "(2E,4Z)-5-Chloro-2-hydroxypenta-2,4-dienoic acid":  {
+                                                             "match_iri":  "",
+                                                             "support_path":  "",
+                                                             "source":  "not_found",
+                                                             "literature_path":  "",
+                                                             "confidence":  0,
+                                                             "resolved_smiles":  "",
+                                                             "match_label":  ""
+                                                         },
+    "(2S)-Hydroxy-(2,6-dichlorophenyl)acetonitrile":  {
+                                                          "match_iri":  "",
+                                                          "support_path":  "",
+                                                          "source":  "not_found",
+                                                          "literature_path":  "",
+                                                          "confidence":  0,
+                                                          "resolved_smiles":  "",
+                                                          "match_label":  ""
+                                                      },
+    "(10E,12Z,15Z)-(9S)-Hydroperoxyoctadeca-(10,12,15)-trienoate":  {
+                                                                        "match_iri":  "",
+                                                                        "support_path":  "",
+                                                                        "source":  "not_found",
+                                                                        "literature_path":  "",
+                                                                        "confidence":  0,
+                                                                        "resolved_smiles":  "",
+                                                                        "match_label":  ""
+                                                                    },
+    "(2S)-Hydroxy-(3,5-dimethoxyphenyl)acetonitrile":  {
+                                                           "match_iri":  "",
+                                                           "support_path":  "",
+                                                           "source":  "not_found",
+                                                           "literature_path":  "",
+                                                           "confidence":  0,
+                                                           "resolved_smiles":  "",
+                                                           "match_label":  ""
+                                                       }
+}

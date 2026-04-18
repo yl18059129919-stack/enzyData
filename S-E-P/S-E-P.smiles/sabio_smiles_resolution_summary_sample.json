@@ -1,0 +1,18 @@
+﻿{
+    "input_csv":  "E:\\data scraping\\S-E-P\\S-E-P.name\\sabio_triplets_with_evidence.csv",
+    "output_csv":  "E:\\data scraping\\S-E-P\\S-E-P.smiles\\sabio_triplets_with_evidence_smiles_sample.csv",
+    "cache_json":  "E:\\data scraping\\S-E-P\\S-E-P.smiles\\sabio_smiles_resolution_cache_sample.json",
+    "unique_name_compounds":  {
+                                  "not_found":  22,
+                                  "literature":  0,
+                                  "api":  8,
+                                  "total_name_like":  30
+                              },
+    "cell_counts":  {
+                        "not_found":  81,
+                        "literature":  0,
+                        "api":  48,
+                        "preexisting_smiles":  27301
+                    },
+    "timestamp":  "2026-04-16T12:41:23"
+}
